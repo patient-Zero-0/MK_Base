@@ -13,12 +13,14 @@ depends:
   - ALG-THM-001
   - ALG-DEF-006
 uses: []
-status: draft
+status: stable
 source: "丘维声《高等代数》第3版 §1.4"
 difficulty: 2
 related:
   - ALG-THM-005
   - ALG-DEF-005
+corollaries:
+  - ALG-THM-005
 applications:
   - "计算机代数：多项式求值与定点除法的 Horner 算法（综合除法）"
   - "编码理论：RS 码的快速求值 / 纠错"
@@ -77,17 +79,20 @@ $$
 代入 $x = c$：
 
 $$
-f(c) = (c - c) q(c) + r = 0 + r = r. \qquad\blacksquare
+f(c) = (c - c) q(c) + r = 0 + r = r.
 $$
+
+$\blacksquare$
 
 **因式定理**：
 
 - ($\Rightarrow$) 若 $(x-c) \mid f$，则余式 $r = 0$，由余数定理得 $f(c) = 0$。
-- ($\Leftarrow$) 若 $f(c) = 0$，则由余数定理，余式 $r = f(c) = 0$，故 $(x-c) \mid f$。$\qquad\blacksquare$
+- ($\Leftarrow$) 若 $f(c) = 0$，则由余数定理，余式 $r = f(c) = 0$，故 $(x-c) \mid f$。$\blacksquare$
 
 ## 常见错误
 
-- ✗ 把余数定理反过来用："$f(c) = r$ 意味着 $r$ 是唯一可能的余数"。这正是余数定理的内容——余数定理本身就是这个结论。
+- ✗ 以为余数定理能直接给出除以二次式 $(x-c)^2$ 的余式。余数定理只处理一次除式 $(x-c)$。
+  反例：$f(x) = x^2$ 除以 $(x-1)^2$ 的余式是 $2x - 1$，而 $f(1) = 1$ 只是余式在 $x = 1$ 处的值，不是余式本身。
 - ✗ 认为因式定理对任意多项式 $g(x)$ 成立：$(g(c) = 0) \iff (g(x) \mid f(x))$。
   因式定理只对**一次因式** $(x-c)$ 成立，不是对任意的 $g(x)$。$g(c) = 0$ 最多说明 $g(x)$ 和 $(x-c)$ 有公因式，但 $g(x) \mid f(x)$ 需要更强的整除条件。
 - ✗ 混淆"$(x-c)$ 是重因式"与"$(x-c)$ 是因式"。

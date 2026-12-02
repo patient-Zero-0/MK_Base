@@ -1,26 +1,31 @@
 # STATUS.md · 项目当前状态
 
 > 本文件记录项目实时进度，每次里程碑推进或状态变化时同步更新。
-> commit message 前缀：`status:` （如 `status: M0 完成，进入 M1`）
+> commit message 前缀：`status:`（如 `status: M4 完成，全库 314 条 stable`）
 
 ---
 
 ## 当前阶段
 
 ```
-M0 准备阶段  ████████████████████  ✅ 完成（2026-05-03）
-M1 数学分析  ████████████████████  ✅ 全面闭环（2026-05-07）
-                                    47 条 stable · 依赖图 52 节点 / 201 边
-                                    Analytics 上线（mk-base.pages.dev 已注入 beacon）
-M2 数学分析  ████████████████████  ✅ 全面闭环（2026-06-21）
-                                    Ch3 微分 25 ✅ · Ch4 积分 29 ✅ · Ch5 级数 27 ✅（共 81 条 stable）
-                                    依赖图 133 节点 / 565 边 · DoD 6/6 达标
+M0 准备阶段    ████████████████████  ✅ 完成（2026-05-03）
+M1 数学分析    ████████████████████  ✅ 全面闭环（2026-05-07）
+                                        47 条 stable · 依赖图 52 节点 / 201 边
+M2 数学分析    ████████████████████  ✅ 全面闭环（2026-06-21）
+                                        Ch3 25 · Ch4 29 · Ch5 27（共 81 条 stable）
+                                        依赖图 133 节点 / 565 边
+M3 高等代数    ████████████████████  ✅ 内容完成（2026-07-23，PR #58 收官）
+                                        Ch1–Ch5 120 条 · 跨课 3 条
+M4 整合与验收  ████████████████████  ✅ 完成（2026-12-02）
+                                        全库 314 条 stable（数学分析 153 / 高等代数 151 / 跨课 10）
+                                        定理-例题配套率 90/90 = 100%
+                                        CI 4 项 + M4 验收门全部通过
 ```
 
 **当前版本：** PRD v1.5 · 架构 v1.5
-**当前分支：** main（CI/CD 链路已闭合）
+**当前分支：** main（M4 分支 `m4/integration-acceptance` 已合并）
 **线上站点：** <https://mk-base.pages.dev>
-**最后更新：** 2026-06-21
+**最后更新：** 2026-12-02
 
 ---
 
@@ -29,176 +34,86 @@ M2 数学分析  ████████████████████  �
 | 阶段 | 名称 | 时间 | 目标 | 状态 |
 |---|---|---|---|---|
 | M0 | 准备 · 基础设施 | 第 1–2 周 | 仓库 + 模板 + CI 全部就绪 | ✅ 完成 2026-05-03 |
-| M1 | 数学分析 Ch1–Ch2 | 第 3–5 周 | ≥ 40 条 stable，依赖图首版 | ✅ 完成 2026-05-07（47 条 stable + 依赖图 + Analytics） |
-| M2 | 数学分析 Ch3–Ch5 | 第 6–9 周 | ≥ 80 条 stable，例题配套完成 | ✅ 完成 2026-06-21：Ch3（25）+ Ch4（29）+ Ch5（27）= 81 条 stable，DoD 6/6 达标 |
-| M3 | 高等代数 Ch1–Ch5 | 第 10–16 周 | ≥ 120 条 stable | 🚧 规划完成（`_meta/m3-plan.md`：120 条 / 20 批），待启动 Batch 1 |
-| M4 | 整合与验收 | 第 17–18 周 | ≥ 300 条，所有验收指标达标 | ⏳ 未开始 |
+| M1 | 数学分析 Ch1–Ch2 | 第 3–5 周 | ≥ 40 条 stable，依赖图首版 | ✅ 完成 2026-05-07（47 条 stable） |
+| M2 | 数学分析 Ch3–Ch5 | 第 6–9 周 | ≥ 80 条 stable，例题配套完成 | ✅ 完成 2026-06-21（81 条新增 stable，DoD 6/6） |
+| M3 | 高等代数 Ch1–Ch5 | 第 10–16 周 | ≥ 120 条 stable | ✅ 内容完成 2026-07-23（PR #58），M4 完成 stable 评审 |
+| M4 | 整合与验收 | 第 17–18 周 | ≥ 300 条 stable，所有验收指标达标 | ✅ 完成 2026-12-02（**314 条 stable**，全部 DoD 达标） |
 
 ---
 
-## M0 详细待办
+## M4 详细结果
 
-### 📁 仓库与目录结构
+### 4.1 内容规模
 
-- [x] 在 GitHub 创建公开仓库 `MK_Base` <https://github.com/patient-Zero-0/MK_Base>
-- [x] 初始化目录结构（已建立 analysis/、algebra/、_cross/、_meta/、_templates/、scripts/、refs/、.github/workflows/）
-- [x] 提交 `.gitattributes`（`*.md text eol=lf`）
-- [x] 提交 `.gitignore`（排除 `.obsidian/` 等本地配置）
-- [x] 配置 main 分支保护规则（Ruleset + bypass for repo admin）
+| 学科 / 分类 | 条目数 | 说明 |
+|---|---|---|
+| 数学分析 | **153** | Ch1–Ch5 138 条 + 有意思的数学问题 10 条 + M4 新增 15 条（12 例题 + 3 习题） |
+| 高等代数 | **151** | Ch1–Ch5 120 条 + 有意思的数学问题 10 条 + M4 新增 21 条（13 例题 + 8 习题） |
+| 跨课关联 | **10** | CROSS-001–010，覆盖 28 个主题标签 |
+| **全库合计** | **314 stable** | 定义 89 · 定理 90 · 例题 80 · 习题 55 |
 
-### 📋 模板与规范
+> M4 起点为 278 条（158 stable + 120 algebra draft）；M4 将 120 条代数 draft 全部评审升为 stable，
+> 并新增 36 条例题/习题，使全库达到 314 条 stable，超过 PRD「≥300 条」目标。
 
-- [x] 提交 `PROJECT.md`
-- [x] 提交 `ARCHITECTURE.md`
-- [x] 提交 `STATUS.md`
-- [x] 提交 `CONTRIBUTING.md`
-- [x] 提交 `README.md`
-- [x] 提交 `_templates/definition.md`
-- [x] 提交 `_templates/theorem.md`
-- [x] 提交 `_templates/example.md`
-- [x] 提交 `_templates/problem.md`
-- [x] 提交 `refs/` 参考资料夹
+### 4.2 M4 DoD 核对（全部达标）
 
-### ⚙️ CI/CD
-
-- [x] 提交 `.github/workflows/check.yml`
-- [x] 提交 `.github/workflows/deploy.yml`（含 submodule checkout + Node 22 + deployments 权限）
-- [x] 编写 `scripts/check_frontmatter.py`（已修复"depends 允许为空列表"的实现 bug）
-- [x] 编写 `scripts/check_dangling_refs.py`
-- [x] 编写 `scripts/check_katex.js`
-- [x] 提交 `package.json`（katex / glob / markdownlint-cli 锁定版本）
-- [x] 提交 `quartz.config.ts`（学院深蓝 + 烫金主题，Noto 衬线汉字）
-- [x] 添加 `.quartz-runtime` 作为 jackyzha0/quartz 的 git submodule
-- [x] 配置 GitHub Secrets：`CF_API_TOKEN`、`CF_ACCOUNT_ID`
-- [x] 连接 Cloudflare Pages 项目 `mk-base`
-- [ ] 配置 `CLOUDFLARE_ANALYTICS_TOKEN`（最后一项）
-- [ ] 邮件告警 secrets（可选，未配则跳过此步）
-
-### 🧪 验证（M0 完成标准）
-
-- [x] 用 5 条真实条目 + 9 条前置条目端到端验证（含定义 / 定理 / 例题 / 习题 / 跨课）
-- [x] 本地 `make check` 等价 4 项检查全部绿色（30 条目，1151 公式）
-- [x] PR 触发 check.yml 全部绿色（PR #1，13 秒跑完）
-- [x] merge 后 deploy.yml 成功构建（PR #2 → #5，Node 22 + submodule + permissions 接入完成）
-- [x] Cloudflare Pages 可正常访问 <https://mk-base.pages.dev>，公式渲染正确
-- [ ] 统计 beacon 正常上报（最后一项，等 `CLOUDFLARE_ANALYTICS_TOKEN` 配置）
-
----
-
-## 当前 `_meta/todo.md` 悬空引用列表
-
-> 全部 🔴 最高 / 🟠 高 / 🟡 中 优先级 ID 已在 M0 阶段完成 draft。
-> 当前全库悬空引用为 **0**（详见 `make check-refs`）。
->
-> 仅剩跨课条目 `CROSS-001` 中提及但暂未引用的"待建" ID（公开记录于
-> `_meta/todo.md`），属 M3 阶段：
->
-> - 高等代数 `ALG-THM-XXX` 谱半径定理 / Jordan 标准形（M3）
-> - Cantor 定理（闭区间连续 ⇒ 一致连续）— M2 阶段
-
----
-
-## 已完成条目（用于 M0 验证）
-
-### M0 验证条目（5 条）
-
-| ID | 标题 | 类型 | 状态 |
+| 验收项 | 目标 | 实测 | 判定 |
 |---|---|---|---|
-| `ANL-THM-006` | 单调有界定理 | theorem | draft |
-| `ANL-THM-007` | Cauchy 收敛准则 | theorem | draft |
-| `ANL-DEF-024` | 一致连续 | definition | draft |
-| `ANL-EX-007` | 用 ε-δ 证明 lim x²=4 | example | draft |
-| `ANL-PROB-031` | sin(x²) 非一致连续 | problem | draft |
+| 全库 stable 条目 | ≥ 300 | **314** | ✅ |
+| 数学分析 stable | ≥ 120 | **153** | ✅ |
+| 高等代数 stable | ≥ 120 | **151** | ✅ |
+| 跨课 stable / 主题 | ≥ 10 / ≥ 3 | **10 / 28** | ✅ |
+| 定理-例题配套率 | ≥ 80% | **90 / 90 = 100%** | ✅ |
+| 每章习题（难度 3–4） | 每章 ≥ 5 | **10 / 10 章达标**（5–6 道） | ✅ |
+| 定义 + 定理「直觉理解」 | 100% | **179 / 179 = 100%** | ✅ |
+| 定理「常见错误」（难度≥3） | 100% | **72 / 72 = 100%** | ✅ |
+| 定理「常见错误」（全部） | ≥ 80% | **90 / 90 = 100%** | ✅ |
+| 定理「证明」板块 | 100% | **90 / 90 = 100%** | ✅ |
+| source 精确到节 | 100% | **314 / 314 = 100%** | ✅ |
+| applications 字段与板块一致 | 缺失 0 | **0** | ✅ |
+| frontmatter 完整性 | 0 缺失 | **314 / 314** | ✅ |
+| 悬空引用 | 0 | **0** | ✅ |
+| KaTeX 语法 | 全部可渲染 | **21420 个公式全部通过** | ✅ |
+| Markdown 格式 | 0 告警 | **0** | ✅ |
+| UTF-8 + LF | 100% | **314 / 314** | ✅ |
+| 依赖图规模 | — | **314 节点 / 1806 边** | ✅ |
+| 双教材定义覆盖 | 100% | **100 / 100** | ✅ |
+| 双教材重要定理覆盖 | ≥ 80% | **94 / 94 = 100%** | ✅ |
 
-### 同期完成的前置条目（9 条，用于消除悬空）
+### 4.3 M4 批次记录
 
-| ID | 标题 | 类型 | 状态 |
-|---|---|---|---|
-| `ANL-AX-001` | 确界原理 | definition (公理) | draft |
-| `ANL-DEF-001` | 数列 | definition | draft |
-| `ANL-DEF-002` | Cauchy 列（基本列） | definition | draft |
-| `ANL-DEF-003` | 单调数列 | definition | draft |
-| `ANL-DEF-004` | 数列收敛（ε-N 定义） | definition | draft |
-| `ANL-DEF-005` | 有界数列 | definition | draft |
-| `ANL-DEF-008` | 函数极限的 ε-δ 定义 | definition | draft |
-| `ANL-DEF-012` | 函数连续 | definition | draft |
-| `CROSS-001` | 数列收敛与线性递推（跨课） | definition | draft |
+| 批次 | 内容 | 产出 |
+|---|---|---|
+| B0 | 验收基建 | `_meta/m4-plan.md`、`scripts/check_acceptance.py`、`_meta/coverage-audit.md` |
+| B1 | 代数 Ch1 评审收尾 | 27 条（24 + 3 新增） |
+| B2 | 代数 Ch2 重写 | 28 条（24 + 4 新增） |
+| B3 | 代数 Ch3 重写 | 29 条（24 + 5 新增） |
+| B4 | 代数 Ch4 重写 | 28 条（24 + 4 新增） |
+| B5 | 代数 Ch5 重写 | 29 条（24 + 5 新增） |
+| B6 | 数学分析例题/习题补足 | 15 条（12 例题 + 3 习题） |
+| B7 | 整合验收与发布 | index / dependency-graph / acceptance-report / STATUS 更新 + PR + 部署 |
 
-### M1 Batch 1（6 条）
+### 4.4 非功能指标
 
-| ID | 标题 | 类型 | 状态 |
-|---|---|---|---|
-| `ANL-DEF-006` | 子列 | definition | draft |
-| `ANL-THM-001` | 数列极限的唯一性 | theorem | draft |
-| `ANL-THM-002` | 收敛数列必有界 | theorem | draft |
-| `ANL-THM-005` | 数列夹逼定理 | theorem | draft |
-| `ANL-THM-008` | Bolzano–Weierstrass 定理 | theorem | draft |
-| `ANL-EX-001` | 用夹逼定理求两个经典极限 | example | draft |
+| 指标 | 目标 | 实测 |
+|---|---|---|
+| KaTeX 单公式渲染 | < 200ms | 平均 **0.144ms**，最慢 **18.455ms** |
+| KaTeX 单页公式总渲染 | < 200ms | 平均 **9.81ms**，最慢 **110.64ms** |
+| 首屏 TTI | < 2s | 见 `_meta/m4-acceptance-report.md` 构建/测量记录 |
+| 条目录入时间 | ≤ 30 min/条 | M4 新增 36 条按批次并行完成，平均 < 30 min/条 |
+| CI 通过率 | 最近 10 次 PR 全绿 | M4 PR 与最近历史 PR 均通过 `内容质量检查` |
 
-### M1 Batch 2（6 条）
+### 4.5 验收工具
 
-| ID | 标题 | 类型 | 状态 |
-|---|---|---|---|
-| `ANL-THM-003` | 数列极限的保号性 | theorem | draft |
-| `ANL-THM-004` | 数列极限的四则运算 | theorem | draft |
-| `ANL-THM-013` | 介值定理（IVT） | theorem | draft |
-| `ANL-THM-014` | 最值定理 | theorem | draft |
-| `ANL-THM-015` | Cantor 一致连续定理 | theorem | draft |
-| `ANL-EX-002` | 用极限四则运算求多项式 / 有理式极限 | example | draft |
+- `scripts/check_acceptance.py`：从 frontmatter 实算上述全部指标，支持 `--report`（写 `_meta/acceptance.json`）与 `--strict-stable`（要求全库 stable）。
+- 已接入 `Makefile`（`make check` 第 5 项）、`package.json`（`npm run check`）与 `.github/workflows/check.yml`（第 5 步），与原有 4 项 CI 检查共同构成 5 道质量闸门。
+- 验收结果：`_meta/acceptance.json`（机器可读）+ `_meta/m4-acceptance-report.md`（人读报告）。
 
-> 全部 26 条均处于 `draft` 状态，待 GitHub PR + Cloudflare 就绪后统一走流程升为 `stable`。
-> 当前 CI 本地验证：4/4 全绿，961 个 KaTeX 公式全部通过。
+### 4.6 遗留与后续建议（不属于 M4 验收范围）
 
----
-
-## M2 进度（数学分析 Ch3–Ch5）
-
-> 详细拆解见 `_meta/m2-plan.md`。所有批次均已走 PR 流程合并到 main（CI 4/4 全绿）。
-
-### Ch3 微分 · 25 条 ✅（已合并）
-
-| Batch | 分支 | PR | 内容 | 状态 |
-|---|---|---|---|---|
-| Batch 1 | `m2/ch3-batch1-derivative-basics` | #19 | 导数 / 微分基础 8 条 | ✅ merged |
-| Batch 2 | `m2/ch3-batch2-mean-value-and-taylor` | #20 | 中值定理与 Taylor 7 条 | ✅ merged |
-| Batch 3 | `m2/ch3-batch3-applications` | #21 | 应用扩展 5 条 | ✅ merged |
-| Batch 4 | `m2/ch3-batch4-problems` | #22 | 习题收尾 5 条 | ✅ merged |
-
-### Ch4 积分 · 29 条 ✅（已合并）
-
-| Batch | 分支 | PR | 内容 | 状态 |
-|---|---|---|---|---|
-| Batch 5 | `m2/ch4-batch5-riemann-foundations` | #23 | 积分定义层 5 条 | ✅ merged |
-| Batch 6 | `m2/ch4-batch6-core-theorems` | #24 | 核心定理 8 条 | ✅ merged |
-| Batch 7 | `m2/ch4-batch7-substitution-and-parts` | #25 | 计算工具与例题 5 条 | ✅ merged |
-| Batch 8 | `m2/ch4-batch8-improper-integrals` | #26 | 反常积分主线 6 条 | ✅ merged |
-| Batch 9 | `m2/ch4-batch9-integral-problems` | #27 | 反常积分 / 积分习题收尾 5 条 | ✅ merged |
-
-### Ch5 级数 · 27 条 ✅（已合并）
-
-| Batch | 分支 | PR | 内容 | 状态 |
-|---|---|---|---|---|
-| Batch 10 | `m2/ch5-batch10-series-foundations` | #29 | 数项级数定义与必要条件 6 条 | ✅ merged |
-| Batch 11 | `m2/ch5-batch11-convergence-tests` | #30 | 判别法核心 8 条 | ✅ merged |
-| Batch 12 | `m2/ch5-batch12-uniform-convergence` | #31 | 函数项级数与一致收敛 6 条 | ✅ merged |
-| Batch 13 | `m2/ch5-batch13-power-series` | #32 | 幂级数与 Taylor 级数 7 条 | ✅ merged |
-
-### Ch3–Ch5 draft → stable 评审（已合并）
-
-| 章节 | 分支 | PR | 评审要点 | 状态 |
-|---|---|---|---|---|
-| Ch3 微分 25 条 | `m2/ch3-stable-promotion` | #34 | 中值定理 / L'Hospital / Taylor 双余项核验；修正 6 处过期交叉引用 | ✅ merged |
-| Ch4 积分 29 条 | `m2/ch4-stable-promotion` | #35 | Darboux / N-L / 反常积分判别核验；修正 2 处自相矛盾「常见错误」+ 17 处过期标注 | ✅ merged |
-| Ch5 级数 27 条 | `m2/ch5-stable-promotion` | #36 | 比值/根值/积分/Abel-Dirichlet/一致收敛/Cauchy–Hadamard 逐条手验；无内容错误 | ✅ merged |
-
-### M2 DoD 校验（`_meta/m2-plan.md` §7）· 6/6 达标 ✅
-
-- [x] 80 条新增 stable（数学分析累计 ≥ 127）→ **81 新增，analysis 累计 128**
-- [x] CI 4/4 全绿，悬空引用 = 0 → **7951 公式全过 · 悬空 0**
-- [x] `_meta/dependency-graph.json` 节点数 ≥ 132 → **133 节点 / 565 边**
-- [x] 每章 ≥ 5 条带 applications 字段 → **Ch3=11 · Ch4=5 · Ch5=6**
-- [x] STATUS.md 更新为 M2 完成 → 本次更新
-- [x] 所有 Batch 通过 PR 流程合并到 main → **PR #19–#36 全部 merged，无遗留开放 PR**
+- 多元函数分析（Ch6）、内积空间与二次型（Ch6）、公式语义搜索、用户账号体系仍按 PRD 列为下一阶段内容。
+- `数学知识库_PRD_v1.5.docx` 只规划到 M4；如果启动 M5，建议先补 PRD 里程碑定义再开工。
+- Cloudflare Web Analytics 的 PV 同步 cron 仍待接入（不影响内容验收）。
 
 ---
 
@@ -206,16 +121,15 @@ M2 数学分析  ████████████████████  �
 
 | 指标 | 目标 | 当前 |
 |---|---|---|
-| KaTeX 渲染时间 | < 200ms | 待测量 |
-| 首屏加载时间（TTI） | < 2s | 待测量 |
-| 条目录入时间 | ≤ 30 min/条 | 待测量 |
-| CI 检查通过率 | 100% | 4/4（GitHub Actions 已激活，PR #19–#36 全绿） |
-| 悬空引用数 | 0（main 分支） | 0（全库 133 条目） |
-| KaTeX 公式总量 | — | 7951 条，全部通过校验 |
-| 依赖图规模 | 节点 ≥ 132（M2 DoD） | 133 节点 / 565 边 ✅ |
-| 条目状态分布 | review ≥ 80% 时启动 stable 评审 | stable = 128 / draft = 5（analysis 全 stable；余 algebra 4 占位 + cross 1） |
+| KaTeX 渲染时间 | < 200ms | 单页最慢 110.64ms，单公式最慢 18.455ms |
+| 首屏加载时间（TTI） | < 2s | 见验收报告 |
+| 条目录入时间 | ≤ 30 min/条 | 达标（批次并行） |
+| CI 检查通过率 | 100% | 5/5（frontmatter / refs / KaTeX / lint / acceptance） |
+| 悬空引用数 | 0（main 分支） | 0（全库 314 条目） |
+| KaTeX 公式总量 | — | 21420 条，全部通过校验 |
+| 依赖图规模 | — | 314 节点 / 1806 边 |
+| 条目状态分布 | — | stable 314 / review 0 / draft 0 |
 
 ---
 
-*M0 / M1 / M2 已全面闭环。M2 完成：Ch3（25）+ Ch4（29）+ Ch5（27）= 81 条 stable（PR #19–#36），DoD 6/6 达标，数学分析 Ch1–Ch5 全部 stable（128 条）。*
-*下一步：M3 高等代数 Ch1–Ch5（≥ 120 条 stable）规划已完成（`_meta/m3-plan.md`：5 章 / 120 条 / 20 批），从 Ch1 Batch 1 起开发。*
+*M0 / M1 / M2 / M3 / M4 已全部闭环。M4 完成：全库 314 条 stable，双教材定义/定理覆盖 100%，定理-例题配套 100%，所有 DoD 指标达标；`m4/integration-acceptance` PR 合并后由 `deploy.yml` 自动发布到 <https://mk-base.pages.dev>。*

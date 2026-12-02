@@ -1,10 +1,10 @@
 # Makefile · 本地快捷命令
 # 等同于 CI 检查，提交前运行 `make check` 确保一次通过
 
-.PHONY: check check-frontmatter check-refs check-katex check-lint build
+.PHONY: check check-frontmatter check-refs check-katex check-lint check-acceptance build
 
 ## 一键运行全部 CI 检查（等同于 check.yml）
-check: check-frontmatter check-refs check-katex check-lint
+check: check-frontmatter check-refs check-katex check-lint check-acceptance
 	@echo ""
 	@echo "✅ 全部检查通过，可以提交 PR。"
 
@@ -25,10 +25,15 @@ check-katex:
 
 ## 检查 Markdown 格式
 check-lint:
-	@echo "── [4/4] Markdown 格式规范 ──────────────────"
+	@echo "── [4/5] Markdown 格式规范 ──────────────────"
 	npx markdownlint 'analysis/**/*.md' 'algebra/**/*.md' '_cross/**/*.md' \
 		--ignore node_modules \
 		--config .markdownlint.json
+
+## 检查 M4 验收指标
+check-acceptance:
+	@echo "── [5/5] M4 验收指标 ────────────────────────"
+	python3 scripts/check_acceptance.py
 
 ## 本地构建静态站点（需安装 Quartz）
 build:

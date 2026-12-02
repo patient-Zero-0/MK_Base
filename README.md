@@ -6,6 +6,11 @@
 以「条目」为最小单元，标注前置依赖、跨课关联与跨专业应用场景，
 面向数学专业学生、跨专业学习者与科研用户。
 
+**项目状态（M4 完成 · 2026-12-02）：** 全库 **314 条 stable** 条目——
+数学分析 153 条、高等代数 151 条、跨课关联 10 条；
+双教材核心定义覆盖 100%，重要定理覆盖 100%，定理-例题配套率 100%，
+CI 5 道质量闸门全部通过。详见 [STATUS.md](STATUS.md)。
+
 ---
 
 ## 快速导航
@@ -42,13 +47,15 @@ MK_Base/
 │   ├── 02-continuity/
 │   ├── 03-differentiation/
 │   ├── 04-integration/
-│   └── 05-series/
+│   ├── 05-series/
+│   └── 06-interesting-problems/
 ├── algebra/                # 高等代数条目（按章节）
 │   ├── 01-polynomials/
 │   ├── 02-determinants/
 │   ├── 03-linear-equations/
 │   ├── 04-linear-spaces/
-│   └── 05-linear-maps/
+│   ├── 05-linear-maps/
+│   └── 06-interesting-problems/
 └── _cross/                 # 跨课关联条目
 ```
 
@@ -62,12 +69,13 @@ MK_Base/
 make check
 ```
 
-等同于 CI 中的 `check.yml`，运行四项闸门：
+等同于 CI 中的 `check.yml`，运行五道闸门：
 
 1. frontmatter 必填字段完整性
 2. depends / uses 悬空引用扫描
 3. LaTeX 公式 KaTeX 语法验证
 4. Markdown 格式规范（markdownlint）
+5. M4 验收指标（stable 数 / 定理-例题配套率 / 板块完整性 / 编码）
 
 ### 安装依赖
 
@@ -103,4 +111,4 @@ pip install pyyaml
 ---
 
 *PRD 完整版本：`数学知识库_PRD_v1.5.docx`*
-*最后更新：2026-05-03（M1 进行中，30 条目 / 25 条 review）*
+*最后更新：2026-12-02（M4 完成，314 条 stable）*

@@ -13,7 +13,7 @@ depends:
   - ALG-DEF-005
   - ALG-THM-003
 uses: []
-status: draft
+status: stable
 source: "丘维声《高等代数》第3版 §1.4"
 difficulty: 3
 related:
@@ -32,10 +32,10 @@ applications:
 
 ## 结论
 
-> 设不可约多项式 $p(x) \mid f(x)$，则 $p$ 是 $f$ 的**重因式** $\iff$ $p$ 整除 $f$ 的形式导数 $f'$。即
+> 设不可约多项式 $p(x) \mid f(x)$，则 $p$ 是 $f$ 的**重因式** $\iff$ $p$ 整除 $f$ 的形式导数 $f'$。即（在 $p \mid f$ 的前提下）
 
 $$
-p^k \mid f,\; k \geq 2 \quad\Longleftrightarrow\quad p \mid f'.
+\text{存在 } k \geq 2 \text{ 使 } p^k \mid f \quad\Longleftrightarrow\quad p \mid f'.
 $$
 
 等价的全域表述：
@@ -58,7 +58,7 @@ $$
 f' = k p^{k-1} p' \cdot g + p^k \cdot g' = p^{k-1} \big( k p' g + p g' \big).
 $$
 
-当 $k \geq 2$ 时，$p^{k-1}$ 至少含一个 $p$，故 $p \mid f'$。反之，若 $p \mid f$ 且 $p \mid f'$，则 $p$ 必须至少是 $f$ 的 2 重因式——否在单因式情形下 $f'$ 的 $p$ 部分不会被消完。
+当 $k \geq 2$ 时，$p^{k-1}$ 至少含一个 $p$，故 $p \mid f'$。反之，若 $p \mid f$ 且 $p \mid f'$，则 $p$ 必须至少是 $f$ 的 $2$ 重因式——否则在单因式情形下 $f'$ 的 $p$ 部分不会被消尽。
 
 ## 证明
 
@@ -84,7 +84,7 @@ $$
 f' = p^{0} (1 \cdot p' g + p g') = p' g + p g'.
 $$
 
-此时 $p \mid (p' g + p g')$。因 $p \mid p g'$，所以 $p \mid p' g$。而 $p$ 不可约（[[ALG-DEF-004]]），$p \nmid p'$（$\deg p' < \deg p$，除非 $p$ 是常数，但 $\deg p \geq 1$），且 $p \nmid g$（构造），故 $p \nmid p' g$，矛盾。
+此时 $p \mid (p'g + pg')$。因 $p \mid pg'$，所以 $p \mid p'g$。另一方面，$\deg p \geq 1$ 且数域特征为 $0$，故 $p' \neq 0$ 且 $\deg p' < \deg p$，比较次数得 $p \nmid p'$；又 $p \nmid g$（构造）。由 [[ALG-THM-003]]，不可约多项式是素元：$p \mid ab$ 必推出 $p \mid a$ 或 $p \mid b$。于是 $p \mid p'g$ 迫使 $p \mid p'$ 或 $p \mid g$，两种情况都与已知矛盾。
 
 因此 $m \neq 1$，即 $m \geq 2$，故 $p$ 是 $f$ 的重因式。$\blacksquare$
 
