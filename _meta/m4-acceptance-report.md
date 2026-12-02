@@ -4,7 +4,7 @@
 > 验收对象：M4「整合与验收」全部交付物
 > 验收环境：Windows 11 · Node v22.18.0 · npm 10.9.3 · Python 3.13.9 · Chrome（Lighthouse 12.8.2）
 > 数据来源：`scripts/check_acceptance.py --strict-stable --report`（机器可读结果见 `_meta/acceptance.json`）
-> 结论：**M4 全部硬性验收指标达标（314 条 stable）**；本地构建与性能测量完成，部署由 `deploy.yml` 在合并后自动执行。
+> 结论：**M4 全部硬性验收指标达标（314 条 stable）**；本地构建与性能测量完成，生产部署成功，线上页面抽检通过。
 
 ---
 
@@ -125,15 +125,19 @@
 模拟慢速 4G 口径下 TTI 3.48s，主要耗时来自 Quartz 客户端 JS 与字体加载（页面总资源约 4.2MB），
 作为后续性能优化项记录，不影响 M4 功能验收。站点生产环境由 Cloudflare CDN 分发，实际首屏通常快于本地静态服务器。
 
-### 4.3 构建
+### 4.3 构建与部署
 
 | 项 | 结果 |
 |---|---|
-| 命令 | `npx quartz build`（`.quartz-runtime`，Node 22，production） |
-| Markdown 解析 | 319 个（314 条内容 + refs/index） |
-| 输出 | **742 个静态文件** |
-| 退出码 | **0** |
-| 备注 | 构建前按 `deploy.yml` 流程同步 analysis / algebra / _cross / refs / index / 主题 |
+| 本地构建命令 | `npx quartz build`（`.quartz-runtime`，Node 22，production） |
+| 本地 Markdown 解析 | 319 个（314 条内容 + refs/index） |
+| 本地输出 | **742 个静态文件** |
+| 本地构建退出码 | **0** |
+| CI 质量检查 | PR #67 `内容质量检查` 通过（run 46859886829，17s） |
+| 合并 | PR #67 已 merge（commit `56b52f0`） |
+| 生产部署 | GitHub Actions run **46859988243** 成功（1m0s，`Deploy to Cloudflare Pages`） |
+| 线上抽检 | 首页 200、新条目 `ALG-EX-038` / `ANL-EX-036` 均 200、sitemap 319 个 URL、beacon 已注入、KaTeX CSS 正常 |
+| 生产地址 | <https://mk-base.pages.dev> |
 
 ### 4.4 条目录入时间（目标 ≤30 min/条）
 
@@ -169,7 +173,7 @@ M4 新增 36 条（代数 21、分析 15），按章节拆成 13 个内容批次
 - [x] `npx quartz build` 本地构建成功
 - [x] KaTeX 单页渲染 < 200ms、桌面真实环境 TTI < 2s
 - [x] `STATUS.md`、`_meta/index.md`、`_meta/dependency-graph.json`、验收报告更新
-- [ ] `deploy.yml` 部署成功、<https://mk-base.pages.dev> 线上抽检 —— 合并后由部署工作流执行并在 PR/最终答复中记录
+- [x] `deploy.yml` 部署成功、<https://mk-base.pages.dev> 线上抽检（run 46859988243；首页与新条目均 200，sitemap 319 URL）
 
 ---
 
@@ -202,4 +206,4 @@ cd .quartz-runtime && npx quartz build
 
 ---
 
-*报告生成：2026-12-02 · 数据来自 `_meta/acceptance.json` 与本地实测；M4 内容全部为 stable。*
+*报告生成：2026-12-02 · 数据来自 `_meta/acceptance.json`、本地实测与部署工作流；M4 内容全部为 stable，生产站点已发布。*

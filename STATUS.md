@@ -109,6 +109,12 @@ M4 整合与验收  ████████████████████
 - 已接入 `Makefile`（`make check` 第 5 项）、`package.json`（`npm run check`）与 `.github/workflows/check.yml`（第 5 步），与原有 4 项 CI 检查共同构成 5 道质量闸门。
 - 验收结果：`_meta/acceptance.json`（机器可读）+ `_meta/m4-acceptance-report.md`（人读报告）。
 
+### 4.6 发布记录
+
+- PR #67（`m4/integration-acceptance`）于 2026-12-02 合并，merge commit `56b52f0`。
+- `Deploy to Cloudflare Pages` run **46859988243** 成功（1m0s），自动发布到 <https://mk-base.pages.dev>。
+- 线上抽检：首页、`/algebra/05-linear-maps/ALG-EX-038`、`/analysis/03-differentiation/ANL-EX-036` 均返回 200；sitemap 319 个 URL；Cloudflare Web Analytics beacon 与 KaTeX CSS 正常。
+
 ### 4.6 遗留与后续建议（不属于 M4 验收范围）
 
 - 多元函数分析（Ch6）、内积空间与二次型（Ch6）、公式语义搜索、用户账号体系仍按 PRD 列为下一阶段内容。
