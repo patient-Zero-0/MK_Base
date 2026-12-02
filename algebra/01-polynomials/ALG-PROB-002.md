@@ -13,20 +13,22 @@ depends:
   - ALG-THM-002
   - ALG-THM-003
 uses: []
-status: draft
+status: stable
 source: "丘维声《高等代数》第3版 §1.5 习题"
 difficulty: 4
 tests:
   - ALG-DEF-004
   - ALG-THM-002
   - ALG-THM-003
-related: []
+related:
+  - ALG-PROB-021
+  - ALG-EX-029
 ---
 
 ## 题目
 
 1. 设 $p(x) \in K[x]$ 不可约。证明：对任意 $f(x) \in K[x]$，要么 $p \mid f$，要么 $\gcd(p, f) = 1$。
-2. 利用 (1) 证明：若不可约多项式 $p$ 满足 $p \mid fg$，则 $p \mid f$ 或 $p \mid g$。（不可约 ⇒ 素性）
+2. 利用 (1) 证明：若不可约多项式 $p$ 满足 $p \mid fg$，则 $p \mid f$ 或 $p \mid g$。（不可约 $\Rightarrow$ 素性）
 3. 在 $\mathbb{Q}[x]$ 中，判断 $f(x) = x^4 + 2x^2 + 1$ 是否可约。若可约，给出分解。
 
 ## 提示

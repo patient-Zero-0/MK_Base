@@ -12,7 +12,7 @@ tags:
 depends:
   - ALG-DEF-001
 uses: []
-status: draft
+status: stable
 source: "丘维声《高等代数》第3版 §1.4"
 difficulty: 2
 related:
@@ -89,7 +89,7 @@ $$
 ## 链接
 
 - 前置：[[ALG-DEF-001]] 一元多项式
-- 核心定理：[[ALG-THM-004]] 余数定理与因式定理（说明根 ⇔ 一次因式）、[[ALG-THM-005]] 根的个数不超过次数
+- 核心定理：[[ALG-THM-004]] 余数定理与因式定理（说明根 $\iff$ 一次因式）、[[ALG-THM-005]] 根的个数不超过次数
 - 关联：[[ALG-DEF-005]] 重因式（根的重数与形式导数直接相关）
 - 用于：[[ALG-THM-006]] 重因式判定
 

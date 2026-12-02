@@ -12,11 +12,13 @@ depends:
   - ALG-DEF-001
   - ALG-DEF-002
 uses: []
-status: draft
+status: stable
 source: "丘维声《高等代数》第3版 §1.2"
 difficulty: 3
 related:
   - ALG-THM-002
+corollaries:
+  - ALG-THM-004
 applications:
   - "符号计算系统：多项式约简的核心算法"
   - "编码理论：CRC 校验码的多项式除法实现"
@@ -85,8 +87,8 @@ $$
 
 ## 推论与应用
 
-- **余数定理**：$f(c) = $ $f(x)$ 除以 $(x - c)$ 的余数。
-- **因式定理**：$(x - c) \mid f(x) \iff f(c) = 0$。
+- **余数定理**（[[ALG-THM-004]]）：$f(x)$ 除以 $(x-c)$ 的余式等于 $f(c)$。
+- **因式定理**（[[ALG-THM-004]]）：$(x - c) \mid f(x) \iff f(c) = 0$。
 - 用于辗转相除法（Euclid 算法）求最大公因式（[[ALG-THM-003]]）。
 - 用于 [[ALG-THM-002]] 唯一分解定理证明。
 

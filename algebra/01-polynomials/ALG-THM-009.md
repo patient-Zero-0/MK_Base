@@ -14,7 +14,7 @@ depends:
   - ALG-DEF-007
   - ALG-DEF-006
 uses: []
-status: draft
+status: stable
 source: "丘维声《高等代数》第3版 §1.5"
 difficulty: 4
 related:
@@ -23,7 +23,7 @@ related:
 corollaries: []
 applications:
   - "符号计算：CAS 系统的有理根搜索与不可约性判定"
-  - "编码理论：分圆多项式的不可约性（$\\\\Phi_n(x)$ 的不可约性决定 CRC/RS 码的代数性质）"
+  - "编码理论：分圆多项式的不可约性决定 BCH/RS 码的代数性质"
 ---
 
 <!-- 正文以 H2 开头。条目标题统一由 frontmatter `title` 字段提供。 -->
@@ -136,11 +136,12 @@ $$
 - ✗ 把有理根定理当充分条件使用：候选有理根中没有一个为零，**不说明**多项式没有有理根以外的根——它当然可以有**无理根**（如 $\sqrt{2}$）或**复根**。
   反例：$x^2 - 2$ 的有理根候选为 $\pm 1, \pm 2$，全部不是根，但多项式有根 $\pm\sqrt{2} \notin \mathbb{Q}$。
 - ✗ 误认为 Eisenstein 判别法是"不可约的充要条件"。它只是**充分条件**——很多不可约多项式不满足 Eisenstein 条件（如 $x^4 + 1$ 在 $\mathbb{Q}[x]$ 不可约，但 Eisenstein 无法直接应用，需要做代换 $x \mapsto x+1$ 后用 Eisenstein）。
-- ✗ 忘记 Gauss 引理的"$\mathbb{Q}[x]$ 可约 ⇔ $\mathbb{Z}[x]$ 可约"需要 $f$ 本原。若非本原，先提取容度（[[ALG-DEF-007]]）再应用。
+- ✗ 忘记 Gauss 引理的"$\mathbb{Q}[x]$ 可约 $\iff$ $\mathbb{Z}[x]$ 可约"需要 $f$ 本原。若非本原，先提取容度（[[ALG-DEF-007]]）再应用。
   反例：$f = 2x + 2 = 2(x+1)$ 在 $\mathbb{Q}[x]$ 中不可约，但若直接在 $\mathbb{Z}[x]$ 中看似乎可约——实际上提取容度 2 后得到本原部分 $x+1$，它在 $\mathbb{Z}[x]$ 中不可约。
-- ✗ 把 Eisenstein 的 $p$ 和多项式中的常数 $p$ 混淆。$p$ 是一个素数，不是多项式的参数。
+- ✗ 漏掉 Eisenstein 条件中的"$p \nmid a_n$"。若首项系数也被 $p$ 整除，结论可以失效。
+  反例：$f(x) = 2x^2 + 2x + 2 = 2(x^2 + x + 1)$，取 $p = 2$ 时 $p \mid a_0, a_1$，$p^2 = 4 \nmid a_0 = 2$，但 $p \mid a_2 = 2$；此时 $f$ 在 $\mathbb{Q}[x]$ 中可约。这说明"首项不被 $p$ 整除"是必要前提，不能省略。
 
-## 推论
+## 推论与应用
 
 1. **Eisenstein 多项式的不可约性**：对任意素数 $p$，$x^n - p$ 在 $\mathbb{Q}[x]$ 不可约。更一般地，$x^n - a$ 在 $a$ 有素因子 $p$ 满足 $p \mid a$ 且 $p^2 \nmid a$ 时不可约。
 2. **分圆多项式**：$\Phi_p(x) = x^{p-1} + x^{p-2} + \cdots + 1$ 在 $\mathbb{Q}[x]$ 不可约（变换 $x \mapsto x+1$ 后用 Eisenstein）。

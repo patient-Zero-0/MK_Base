@@ -12,7 +12,7 @@ tags:
 depends:
   - ALG-DEF-001
 uses: []
-status: draft
+status: stable
 source: "丘维声《高等代数》第3版 §1.5"
 difficulty: 3
 related:
@@ -65,7 +65,7 @@ $$
 **本原性与底域的关系**：
 
 > 本原多项式是 $\mathbb{Z}[x]$ 的概念，不直接用于 $K[x]$（$K$ 是域）。引入它是因为 $\mathbb{Z}[x]$ 是**整系数环**（不是域上的多项式环），
-> 而 Eisenstein 判别法（ALG-THM-009，待建）需要将 $\mathbb{Z}[x]$ 上的分解问题归约到 $\mathbb{Q}[x]$，
+> 而 Eisenstein 判别法（[[ALG-THM-009]]）需要将 $\mathbb{Z}[x]$ 上的分解问题归约到 $\mathbb{Q}[x]$，
 > 再借由本原性回到 $\mathbb{Z}[x]$。
 
 ## 直觉理解
@@ -95,7 +95,7 @@ $$
 ## 链接
 
 - 前置：[[ALG-DEF-001]] 一元多项式
-- 核心工具：有理根定理 + Eisenstein 判别法（ALG-THM-009，待建）
+- 核心工具：有理根定理 + Eisenstein 判别法（[[ALG-THM-009]]）
 - 关联：[[ALG-THM-002]] 唯一分解定理（Gauss 引理将 $\mathbb{Z}[x]$ 也纳入唯一分解整环）
 
 ## 跨专业应用

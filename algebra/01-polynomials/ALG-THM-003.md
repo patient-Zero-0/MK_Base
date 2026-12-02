@@ -12,7 +12,7 @@ depends:
   - ALG-DEF-003
   - ALG-THM-001
 uses: []
-status: draft
+status: stable
 source: "丘维声《高等代数》第3版 §1.3"
 difficulty: 3
 related:
@@ -76,12 +76,12 @@ $$
 $$
 r_{k+1} = u_0 f + v_0 g, \quad u_0, v_0 \in K[x].
 $$
-首一化（乘以常数）得 $u f + v g = \gcd(f, g)$。$\quad\blacksquare$
+首一化（乘以常数）得 $u f + v g = \gcd(f, g)$。$\blacksquare$
 
 **第 3 步（互素判据）。**
 
 - （$\Rightarrow$）若 $\gcd(f,g)=1$，由第 2 步直接得 $uf+vg=1$。
-- （$\Leftarrow$）若 $uf+vg=1$，则 $f, g$ 的任一公因式 $c$ 整除左端 $uf+vg=1$，故 $\deg c = 0$，即公因式只有非零常数，$\gcd(f,g)=1$。$\quad\blacksquare$
+- （$\Leftarrow$）若 $uf+vg=1$，则 $f, g$ 的任一公因式 $c$ 整除左端 $uf+vg=1$，故 $\deg c = 0$，即公因式只有非零常数，$\gcd(f,g)=1$。$\blacksquare$
 
 ## 常见错误
 
@@ -100,7 +100,7 @@ $$
 ## 链接
 
 - 前置：[[ALG-DEF-003]] 最大公因式与互素、[[ALG-THM-001]] 带余除法
-- 关键应用：[[ALG-THM-002]] 唯一分解定理（Bézout ⇒ 不可约的素性 ⇒ 分解唯一）
+- 关键应用：[[ALG-THM-002]] 唯一分解定理（Bézout $\Rightarrow$ 不可约的素性 $\Rightarrow$ 分解唯一）
 - 推广：欧氏环（Euclidean Domain）上 Bézout 等式的一般理论
 
 ## 跨专业应用

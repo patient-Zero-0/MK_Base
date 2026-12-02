@@ -12,7 +12,7 @@ depends:
   - ALG-DEF-001
   - ALG-DEF-002
 uses: []
-status: draft
+status: stable
 source: "丘维声《高等代数》第3版 §1.4"
 difficulty: 3
 related:
