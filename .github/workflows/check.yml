@@ -8,6 +8,12 @@ on:
       - "algebra/**/*.md"
       - "_cross/**/*.md"
       - "_templates/**/*.md"
+      - "scripts/**"
+      - ".github/workflows/**"
+      - "_meta/**"
+      - "*.md"
+      - "Makefile"
+      - "package.json"
 
 jobs:
   check:
