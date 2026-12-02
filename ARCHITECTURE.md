@@ -39,7 +39,7 @@ Obsidian 本地编辑
     ↓ git push
 draft/* 分支
     ↓ 发起 Pull Request
-check.yml 自动检查（4 项）
+check.yml 自动检查（5 项）
     ↓ 全部通过
 Code Review（人工）
     ↓ merge
@@ -88,9 +88,10 @@ _meta/analytics.json（公开）
 | 步骤 | 工具 | 检查内容 |
 |---|---|---|
 | ① frontmatter 完整性 | 自定义 Python 脚本 | 所有必填字段存在且非空 |
-| ② 悬空引用扫描 | 自定义 Python 脚本 | depends/uses 引用的 ID 均已存在 |
+| ② 悬空引用扫描 | 自定义 Python 脚本 | depends/uses 等引用的 ID 均已存在 |
 | ③ LaTeX 语法验证 | node-katex | 所有公式可渲染，无报错 |
 | ④ Markdown 格式规范 | markdownlint | 符合 `.markdownlint.json` 配置 |
+| ⑤ M4 验收指标 | `scripts/check_acceptance.py` | stable 数、定理-例题配套率、板块完整性、ID/编码规范 |
 
 ### `deploy.yml` — 自动发布
 
@@ -142,3 +143,4 @@ arch/*        ← 架构变更，命名如 arch/migrate-search-engine
 | v1.0 | 2025-01-15 | 全栈初始化 | 项目立项，MVP 阶段零成本选型 |
 | v1.4 | 2025-01-15 | 部署 / 统计 / CI | Cloudflare Pages 优于 GitHub Pages；隐私承诺要求无 Cookie 统计；CI 职责分离 |
 | v1.5 | 2025-01-15 | 架构活文档化 | 架构草案改为持续迭代模式，建立迭代日志机制 |
+| v1.5-M4 | 2026-12-02 | CI 增加 M4 验收闸门 | `scripts/check_acceptance.py` 接入 check.yml，五道质量闸门；全库 314 条 stable |

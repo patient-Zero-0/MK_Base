@@ -220,7 +220,7 @@ git push origin draft/analysis-limits
 
 ## 6. CI 质量闸门说明
 
-PR 发起后，`check.yml` 自动运行以下四项检查，**任一失败则阻断合并**：
+PR 发起后，`check.yml` 自动运行以下五项检查，**任一失败则阻断合并**：
 
 ### ① frontmatter 完整性（`scripts/check_frontmatter.py`）
 
@@ -258,16 +258,29 @@ node scripts/check_katex.js analysis/01-limits/ANL-THM-006.md
 npx markdownlint analysis/01-limits/ANL-THM-006.md
 ```
 
+### ⑤ M4 验收指标（`scripts/check_acceptance.py`）
+
+从 frontmatter 与正文实算全库 stable 数、定理-例题配套率、每章习题难度分布、
+直觉理解/常见错误/证明板块覆盖率、applications 与板块一致性、ID/编码规范等。
+
+```bash
+# 本地运行
+python3 scripts/check_acceptance.py
+# 生成机器可读报告（_meta/acceptance.json）
+python3 scripts/check_acceptance.py --report
+```
+
 ### 本地一键检查
 
 ```bash
-# 在提交前运行，等同于 CI 检查
+# 在提交前运行，等同于 CI 检查（5 项）
 make check
 # 或逐步运行
 python3 scripts/check_frontmatter.py --all
 python3 scripts/check_dangling_refs.py
 node scripts/check_katex.js --all
-npx markdownlint '**/*.md' --ignore node_modules
+npx markdownlint 'analysis/**/*.md' 'algebra/**/*.md' '_cross/**/*.md' --ignore node_modules --config .markdownlint.json
+python3 scripts/check_acceptance.py
 ```
 
 ---

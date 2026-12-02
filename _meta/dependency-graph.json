@@ -1,39 +1,45 @@
 {
-  "generated_at": "2026-06-22T01:47:45+00:00",
+  "generated_at": "2026-12-02T10:17:23+00:00",
   "schema_version": 1,
   "stats": {
-    "total_nodes": 136,
-    "total_edges": 578,
+    "total_nodes": 314,
+    "total_edges": 1806,
     "by_subject": {
-      "analysis": 128,
-      "algebra": 7,
-      "cross": 1
+      "analysis": 153,
+      "algebra": 151,
+      "cross": 10
     },
     "by_chapter": {
-      "analysis/01-limits": 25,
-      "analysis/02-continuity": 22,
-      "analysis/03-differentiation": 25,
-      "analysis/04-integration": 29,
-      "analysis/05-series": 27,
-      "algebra/01-polynomials": 7,
-      "cross/_cross": 1
+      "analysis/01-limits": 27,
+      "analysis/02-continuity": 24,
+      "analysis/03-differentiation": 29,
+      "analysis/04-integration": 32,
+      "analysis/05-series": 31,
+      "analysis/06-interesting-problems": 10,
+      "algebra/01-polynomials": 27,
+      "algebra/02-determinants": 28,
+      "algebra/03-linear-equations": 29,
+      "algebra/04-linear-spaces": 28,
+      "algebra/05-linear-maps": 29,
+      "algebra/06-interesting-problems": 10,
+      "cross/_cross": 10
     },
     "by_type": {
-      "definition": 45,
-      "example": 18,
-      "problem": 24,
-      "theorem": 49
+      "definition": 89,
+      "example": 80,
+      "problem": 55,
+      "theorem": 90
     },
     "by_status": {
-      "stable": 128,
-      "draft": 8
+      "stable": 314
     },
     "by_edge_kind": {
-      "related": 229,
-      "depends": 276,
-      "illustrates": 21,
-      "tests": 42,
-      "uses": 10
+      "related": 655,
+      "depends": 846,
+      "illustrates": 135,
+      "tests": 131,
+      "uses": 10,
+      "corollaries": 29
     }
   },
   "nodes": [
@@ -169,7 +175,7 @@
     },
     {
       "id": "ANL-EX-001",
-      "title": "用夹逼定理求 lim sin(n)/n 与 lim n^(1/n)",
+      "title": "用夹逼定理求两个数列的极限",
       "type": "example",
       "subject": "analysis",
       "chapter": "01-limits",
@@ -199,7 +205,7 @@
     },
     {
       "id": "ANL-EX-003",
-      "title": "用单调有界证明 (1+1/n)^n 收敛（自然常数 e 的存在性）",
+      "title": "用单调有界定理证明自然常数 e 的存在性",
       "type": "example",
       "subject": "analysis",
       "chapter": "01-limits",
@@ -212,6 +218,37 @@
         "例题"
       ],
       "path": "analysis/01-limits/ANL-EX-003.md"
+    },
+    {
+      "id": "ANL-EX-030",
+      "title": "由平方的极限反推数列的极限",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "01-limits",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "极限",
+        "有界性",
+        "保号性"
+      ],
+      "path": "analysis/01-limits/ANL-EX-030.md"
+    },
+    {
+      "id": "ANL-EX-031",
+      "title": "有界数列收敛当且仅当所有收敛子列极限相同",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "01-limits",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "极限",
+        "子列",
+        "Cauchy 准则",
+        "致密性定理"
+      ],
+      "path": "analysis/01-limits/ANL-EX-031.md"
     },
     {
       "id": "ANL-PROB-004",
@@ -502,7 +539,7 @@
     },
     {
       "id": "ANL-EX-004",
-      "title": "用 Heine 归结原则证明 lim sin(1/x) 不存在",
+      "title": "用 Heine 归结原则证明函数极限不存在",
       "type": "example",
       "subject": "analysis",
       "chapter": "02-continuity",
@@ -534,7 +571,7 @@
     },
     {
       "id": "ANL-EX-007",
-      "title": "用 ε-δ 证明 lim_{x→2} x² = 4",
+      "title": "用 ε-δ 定义证明二次函数的极限",
       "type": "example",
       "subject": "analysis",
       "chapter": "02-continuity",
@@ -546,6 +583,37 @@
         "例题"
       ],
       "path": "analysis/02-continuity/ANL-EX-007.md"
+    },
+    {
+      "id": "ANL-EX-032",
+      "title": "由极限值反求有理式中的参数",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "02-continuity",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "函数极限",
+        "四则运算",
+        "保号性"
+      ],
+      "path": "analysis/02-continuity/ANL-EX-032.md"
+    },
+    {
+      "id": "ANL-EX-033",
+      "title": "闭区间连续函数值域的刻画与方程根的判定",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "02-continuity",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "连续",
+        "介值定理",
+        "最值定理",
+        "值域"
+      ],
+      "path": "analysis/02-continuity/ANL-EX-033.md"
     },
     {
       "id": "ANL-PROB-001",
@@ -625,7 +693,7 @@
     },
     {
       "id": "ANL-PROB-031",
-      "title": "证明 sin(x²) 在 ℝ 上非一致连续",
+      "title": "证明复合函数在实数集上非一致连续",
       "type": "problem",
       "subject": "analysis",
       "chapter": "02-continuity",
@@ -864,7 +932,7 @@
     },
     {
       "id": "ANL-EX-008",
-      "title": "用定义求 $x^n$、$e^x$、$\\sin x$ 的导数",
+      "title": "用定义求三类初等函数的导数",
       "type": "example",
       "subject": "analysis",
       "chapter": "03-differentiation",
@@ -907,6 +975,53 @@
         "中值定理"
       ],
       "path": "analysis/03-differentiation/ANL-EX-010.md"
+    },
+    {
+      "id": "ANL-EX-034",
+      "title": "分段函数在分界点处的可导性与连续性",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "03-differentiation",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "微分",
+        "可导性",
+        "连续性",
+        "分段函数"
+      ],
+      "path": "analysis/03-differentiation/ANL-EX-034.md"
+    },
+    {
+      "id": "ANL-EX-035",
+      "title": "反函数求导公式与严格单调性的证明",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "03-differentiation",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "微分",
+        "反函数",
+        "中值定理"
+      ],
+      "path": "analysis/03-differentiation/ANL-EX-035.md"
+    },
+    {
+      "id": "ANL-EX-036",
+      "title": "用三种微分工具计算同一个函数极限",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "03-differentiation",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "微分",
+        "中值定理",
+        "L'Hospital 法则",
+        "Taylor 公式"
+      ],
+      "path": "analysis/03-differentiation/ANL-EX-036.md"
     },
     {
       "id": "ANL-PROB-011",
@@ -969,6 +1084,22 @@
         "Jensen"
       ],
       "path": "analysis/03-differentiation/ANL-PROB-014.md"
+    },
+    {
+      "id": "ANL-PROB-032",
+      "title": "Cauchy 中值定理、L'Hospital 法则与 Taylor 公式综合",
+      "type": "problem",
+      "subject": "analysis",
+      "chapter": "03-differentiation",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "微分",
+        "中值定理",
+        "L'Hospital",
+        "Taylor 公式"
+      ],
+      "path": "analysis/03-differentiation/ANL-PROB-032.md"
     },
     {
       "id": "ANL-THM-016",
@@ -1258,7 +1389,7 @@
     },
     {
       "id": "ANL-EX-011",
-      "title": "用定义计算 $\\int_0^1 x^2 \\, dx$",
+      "title": "用定义计算幂函数的定积分",
       "type": "example",
       "subject": "analysis",
       "chapter": "04-integration",
@@ -1319,7 +1450,7 @@
     },
     {
       "id": "ANL-EX-015",
-      "title": "$\\int_0^{+\\infty} \\frac{\\sin x}{x} dx$ 的收敛性（Dirichlet 积分）",
+      "title": "Dirichlet 积分的收敛性",
       "type": "example",
       "subject": "analysis",
       "chapter": "04-integration",
@@ -1332,6 +1463,55 @@
         "Dirichlet"
       ],
       "path": "analysis/04-integration/ANL-EX-015.md"
+    },
+    {
+      "id": "ANL-EX-037",
+      "title": "Riemann 可积判定的综合应用：三类典型函数",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "04-integration",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "积分",
+        "可积性",
+        "Darboux 准则",
+        "连续",
+        "单调"
+      ],
+      "path": "analysis/04-integration/ANL-EX-037.md"
+    },
+    {
+      "id": "ANL-EX-038",
+      "title": "积分中值定理的开区间加强及其反例",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "04-integration",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "积分",
+        "中值定理",
+        "平均值",
+        "区间可加性"
+      ],
+      "path": "analysis/04-integration/ANL-EX-038.md"
+    },
+    {
+      "id": "ANL-EX-039",
+      "title": "变限积分与 Newton–Leibniz 公式的相互印证",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "04-integration",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "积分",
+        "变限积分",
+        "Newton-Leibniz",
+        "微积分基本定理"
+      ],
+      "path": "analysis/04-integration/ANL-EX-039.md"
     },
     {
       "id": "ANL-PROB-015",
@@ -1351,7 +1531,7 @@
     },
     {
       "id": "ANL-PROB-016",
-      "title": "反常积分综合：高斯积分 ∫₀^∞ e^{-x²}dx 与 Γ 函数联系",
+      "title": "反常积分综合：高斯积分与 Γ 函数的联系",
       "type": "problem",
       "subject": "analysis",
       "chapter": "04-integration",
@@ -1743,6 +1923,39 @@
       "path": "analysis/05-series/ANL-EX-019.md"
     },
     {
+      "id": "ANL-EX-040",
+      "title": "级数收敛必要条件与 Cauchy 准则的运用",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "05-series",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "级数",
+        "Cauchy 准则",
+        "必要条件",
+        "调和级数"
+      ],
+      "path": "analysis/05-series/ANL-EX-040.md"
+    },
+    {
+      "id": "ANL-EX-041",
+      "title": "交错级数与 Abel–Dirichlet、Weierstrass 判别法的选择",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "05-series",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "级数",
+        "Leibniz",
+        "Dirichlet",
+        "Abel",
+        "Weierstrass"
+      ],
+      "path": "analysis/05-series/ANL-EX-041.md"
+    },
+    {
       "id": "ANL-PROB-020",
       "title": "数项级数敛散综合判定（5 题混合）",
       "type": "problem",
@@ -1803,6 +2016,39 @@
         "收敛域"
       ],
       "path": "analysis/05-series/ANL-PROB-023.md"
+    },
+    {
+      "id": "ANL-PROB-033",
+      "title": "正项级数比值、根值与积分判别法的分工",
+      "type": "problem",
+      "subject": "analysis",
+      "chapter": "05-series",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "级数",
+        "正项级数",
+        "比值判别法",
+        "根值判别法",
+        "积分判别法"
+      ],
+      "path": "analysis/05-series/ANL-PROB-033.md"
+    },
+    {
+      "id": "ANL-PROB-034",
+      "title": "数项级数敛散性综合判定",
+      "type": "problem",
+      "subject": "analysis",
+      "chapter": "05-series",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "数项级数",
+        "收敛判别",
+        "交错级数",
+        "积分判别法"
+      ],
+      "path": "analysis/05-series/ANL-PROB-034.md"
     },
     {
       "id": "ANL-THM-036",
@@ -1971,16 +2217,177 @@
       "path": "analysis/05-series/ANL-THM-046.md"
     },
     {
+      "id": "ANL-EX-020",
+      "title": "巴塞尔问题：自然数平方倒数和",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "级数",
+        "巴塞尔问题",
+        "无穷乘积",
+        "幂级数"
+      ],
+      "path": "analysis/06-interesting-problems/ANL-EX-020.md"
+    },
+    {
+      "id": "ANL-EX-021",
+      "title": "欧拉常数：调和级数与对数的差",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "数列",
+        "调和级数",
+        "欧拉常数",
+        "单调有界"
+      ],
+      "path": "analysis/06-interesting-problems/ANL-EX-021.md"
+    },
+    {
+      "id": "ANL-EX-022",
+      "title": "斯特林公式：阶乘的渐近",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "级数",
+        "斯特林公式",
+        "渐近展开",
+        "Wallis"
+      ],
+      "path": "analysis/06-interesting-problems/ANL-EX-022.md"
+    },
+    {
+      "id": "ANL-EX-023",
+      "title": "康托集与康托函数：连续与测度的边界",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "连续",
+        "康托集",
+        "反例",
+        "一致连续"
+      ],
+      "path": "analysis/06-interesting-problems/ANL-EX-023.md"
+    },
+    {
+      "id": "ANL-EX-024",
+      "title": "魏尔斯特拉斯函数：处处连续却处处不可导",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 5,
+      "tags": [
+        "连续",
+        "不可导",
+        "一致收敛",
+        "反例"
+      ],
+      "path": "analysis/06-interesting-problems/ANL-EX-024.md"
+    },
+    {
+      "id": "ANL-EX-025",
+      "title": "Frullani 积分：两个指数函数之差",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "反常积分",
+        "Frullani",
+        "累次积分",
+        "换序"
+      ],
+      "path": "analysis/06-interesting-problems/ANL-EX-025.md"
+    },
+    {
+      "id": "ANL-EX-026",
+      "title": "大二之梦：幂塔的积分与级数",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "反常积分",
+        "级数",
+        "一致收敛",
+        "幂级数"
+      ],
+      "path": "analysis/06-interesting-problems/ANL-EX-026.md"
+    },
+    {
+      "id": "ANL-EX-027",
+      "title": "莱布尼茨级数与阿贝尔极限定理",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "级数",
+        "幂级数",
+        "阿贝尔定理",
+        "莱布尼茨级数"
+      ],
+      "path": "analysis/06-interesting-problems/ANL-EX-027.md"
+    },
+    {
+      "id": "ANL-EX-028",
+      "title": "达布定理：导函数的介值性",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "导数",
+        "达布定理",
+        "介值定理",
+        "反例"
+      ],
+      "path": "analysis/06-interesting-problems/ANL-EX-028.md"
+    },
+    {
+      "id": "ANL-EX-029",
+      "title": "肯普纳级数：删去含 9 的项之后",
+      "type": "example",
+      "subject": "analysis",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "级数",
+        "调和级数",
+        "肯普纳级数",
+        "比较判别法"
+      ],
+      "path": "analysis/06-interesting-problems/ANL-EX-029.md"
+    },
+    {
       "id": "ALG-DEF-001",
       "title": "一元多项式",
       "type": "definition",
       "subject": "algebra",
       "chapter": "01-polynomials",
-      "status": "draft",
+      "status": "stable",
       "difficulty": 1,
       "tags": [
         "多项式",
-        "基础概念"
+        "基础概念",
+        "多项式环"
       ],
       "path": "algebra/01-polynomials/ALG-DEF-001.md"
     },
@@ -1990,7 +2397,7 @@
       "type": "definition",
       "subject": "algebra",
       "chapter": "01-polynomials",
-      "status": "draft",
+      "status": "stable",
       "difficulty": 2,
       "tags": [
         "多项式",
@@ -2004,7 +2411,7 @@
       "type": "definition",
       "subject": "algebra",
       "chapter": "01-polynomials",
-      "status": "draft",
+      "status": "stable",
       "difficulty": 2,
       "tags": [
         "多项式",
@@ -2019,7 +2426,7 @@
       "type": "definition",
       "subject": "algebra",
       "chapter": "01-polynomials",
-      "status": "draft",
+      "status": "stable",
       "difficulty": 3,
       "tags": [
         "多项式",
@@ -2029,12 +2436,233 @@
       "path": "algebra/01-polynomials/ALG-DEF-004.md"
     },
     {
+      "id": "ALG-DEF-005",
+      "title": "重因式与多项式的形式导数",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "多项式",
+        "重因式",
+        "形式导数"
+      ],
+      "path": "algebra/01-polynomials/ALG-DEF-005.md"
+    },
+    {
+      "id": "ALG-DEF-006",
+      "title": "多项式函数、根与重数",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "多项式",
+        "多项式函数",
+        "根",
+        "重数"
+      ],
+      "path": "algebra/01-polynomials/ALG-DEF-006.md"
+    },
+    {
+      "id": "ALG-DEF-007",
+      "title": "本原多项式与容度（Gauss 引理用）",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "多项式",
+        "本原多项式",
+        "Gauss引理",
+        "整系数"
+      ],
+      "path": "algebra/01-polynomials/ALG-DEF-007.md"
+    },
+    {
+      "id": "ALG-DEF-008",
+      "title": "对称多项式与初等对称多项式",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "多项式",
+        "对称多项式",
+        "初等对称多项式"
+      ],
+      "path": "algebra/01-polynomials/ALG-DEF-008.md"
+    },
+    {
+      "id": "ALG-EX-001",
+      "title": "辗转相除法求最大公因式与 Bézout 系数",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "多项式",
+        "辗转相除",
+        "Bézout",
+        "gcd"
+      ],
+      "path": "algebra/01-polynomials/ALG-EX-001.md"
+    },
+    {
+      "id": "ALG-EX-002",
+      "title": "用形式导数判定并去除重因式",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "多项式",
+        "重因式",
+        "形式导数",
+        "gcd"
+      ],
+      "path": "algebra/01-polynomials/ALG-EX-002.md"
+    },
+    {
+      "id": "ALG-EX-003",
+      "title": "Eisenstein / 有理根法判定不可约性",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "多项式",
+        "不可约",
+        "Eisenstein",
+        "有理根"
+      ],
+      "path": "algebra/01-polynomials/ALG-EX-003.md"
+    },
+    {
+      "id": "ALG-EX-028",
+      "title": "带余除法、余数定理与因式定理综合",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "多项式",
+        "带余除法",
+        "余数定理",
+        "因式定理"
+      ],
+      "path": "algebra/01-polynomials/ALG-EX-028.md"
+    },
+    {
+      "id": "ALG-EX-029",
+      "title": "唯一分解定理与实系数多项式标准分解",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "多项式",
+        "唯一分解",
+        "标准分解",
+        "不可约"
+      ],
+      "path": "algebra/01-polynomials/ALG-EX-029.md"
+    },
+    {
+      "id": "ALG-PROB-001",
+      "title": "整除与互素综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "多项式",
+        "整除",
+        "互素",
+        "综合"
+      ],
+      "path": "algebra/01-polynomials/ALG-PROB-001.md"
+    },
+    {
+      "id": "ALG-PROB-002",
+      "title": "不可约性与唯一分解证明",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "多项式",
+        "不可约",
+        "唯一分解"
+      ],
+      "path": "algebra/01-polynomials/ALG-PROB-002.md"
+    },
+    {
+      "id": "ALG-PROB-003",
+      "title": "重根与导数综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "多项式",
+        "重根",
+        "形式导数",
+        "重因式"
+      ],
+      "path": "algebra/01-polynomials/ALG-PROB-003.md"
+    },
+    {
+      "id": "ALG-PROB-004",
+      "title": "对称多项式化初等对称多项式",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "多项式",
+        "对称多项式",
+        "初等对称多项式",
+        "判别式"
+      ],
+      "path": "algebra/01-polynomials/ALG-PROB-004.md"
+    },
+    {
+      "id": "ALG-PROB-021",
+      "title": "多项式唯一分解与不可约性综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "多项式",
+        "唯一分解",
+        "不可约",
+        "Eisenstein"
+      ],
+      "path": "algebra/01-polynomials/ALG-PROB-021.md"
+    },
+    {
       "id": "ALG-THM-001",
       "title": "多项式带余除法",
       "type": "theorem",
       "subject": "algebra",
       "chapter": "01-polynomials",
-      "status": "draft",
+      "status": "stable",
       "difficulty": 3,
       "tags": [
         "多项式",
@@ -2049,7 +2677,7 @@
       "type": "theorem",
       "subject": "algebra",
       "chapter": "01-polynomials",
-      "status": "draft",
+      "status": "stable",
       "difficulty": 4,
       "tags": [
         "多项式",
@@ -2064,7 +2692,7 @@
       "type": "theorem",
       "subject": "algebra",
       "chapter": "01-polynomials",
-      "status": "draft",
+      "status": "stable",
       "difficulty": 3,
       "tags": [
         "多项式",
@@ -2074,19 +2702,2165 @@
       "path": "algebra/01-polynomials/ALG-THM-003.md"
     },
     {
+      "id": "ALG-THM-004",
+      "title": "余数定理与因式定理",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "多项式",
+        "余数定理",
+        "因式定理",
+        "根"
+      ],
+      "path": "algebra/01-polynomials/ALG-THM-004.md"
+    },
+    {
+      "id": "ALG-THM-005",
+      "title": "根的个数不超过次数（含重数）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "多项式",
+        "根",
+        "次数",
+        "代数基本定理"
+      ],
+      "path": "algebra/01-polynomials/ALG-THM-005.md"
+    },
+    {
+      "id": "ALG-THM-006",
+      "title": "重因式判定（最大公因式刻画）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "多项式",
+        "重因式",
+        "形式导数",
+        "最大公因式"
+      ],
+      "path": "algebra/01-polynomials/ALG-THM-006.md"
+    },
+    {
+      "id": "ALG-THM-007",
+      "title": "代数基本定理（声明 + 一次因式分解推论）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 5,
+      "tags": [
+        "多项式",
+        "代数基本定理",
+        "复数域",
+        "因式分解"
+      ],
+      "path": "algebra/01-polynomials/ALG-THM-007.md"
+    },
+    {
+      "id": "ALG-THM-008",
+      "title": "实系数多项式标准分解（共轭虚根成对）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "多项式",
+        "实系数",
+        "共轭根",
+        "标准分解"
+      ],
+      "path": "algebra/01-polynomials/ALG-THM-008.md"
+    },
+    {
+      "id": "ALG-THM-009",
+      "title": "有理根定理 + Eisenstein 判别法 + Gauss 引理",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "01-polynomials",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "多项式",
+        "有理根",
+        "Eisenstein",
+        "Gauss引理",
+        "不可约性"
+      ],
+      "path": "algebra/01-polynomials/ALG-THM-009.md"
+    },
+    {
+      "id": "ALG-DEF-009",
+      "title": "排列、逆序数与奇偶排列",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 1,
+      "tags": [
+        "行列式",
+        "排列",
+        "逆序数",
+        "奇偶性"
+      ],
+      "path": "algebra/02-determinants/ALG-DEF-009.md"
+    },
+    {
+      "id": "ALG-DEF-010",
+      "title": "n 阶行列式（完全展开定义）",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "n阶行列式",
+        "完全展开",
+        "排列"
+      ],
+      "path": "algebra/02-determinants/ALG-DEF-010.md"
+    },
+    {
+      "id": "ALG-DEF-011",
+      "title": "余子式与代数余子式",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "行列式",
+        "余子式",
+        "代数余子式"
+      ],
+      "path": "algebra/02-determinants/ALG-DEF-011.md"
+    },
+    {
+      "id": "ALG-DEF-012",
+      "title": "k 阶子式与代数余子式",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "k阶子式",
+        "代数余子式",
+        "主子式"
+      ],
+      "path": "algebra/02-determinants/ALG-DEF-012.md"
+    },
+    {
+      "id": "ALG-DEF-013",
+      "title": "转置行列式",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 1,
+      "tags": [
+        "行列式",
+        "转置",
+        "行列对称"
+      ],
+      "path": "algebra/02-determinants/ALG-DEF-013.md"
+    },
+    {
+      "id": "ALG-DEF-014",
+      "title": "Vandermonde 行列式",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "行列式",
+        "Vandermonde",
+        "多项式插值"
+      ],
+      "path": "algebra/02-determinants/ALG-DEF-014.md"
+    },
+    {
+      "id": "ALG-DEF-015",
+      "title": "伴随矩阵",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "矩阵",
+        "伴随矩阵",
+        "逆矩阵",
+        "代数余子式"
+      ],
+      "path": "algebra/02-determinants/ALG-DEF-015.md"
+    },
+    {
+      "id": "ALG-EX-004",
+      "title": "用性质与降阶展开计算具体行列式",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "计算",
+        "降阶展开"
+      ],
+      "path": "algebra/02-determinants/ALG-EX-004.md"
+    },
+    {
+      "id": "ALG-EX-005",
+      "title": "广义 Vandermonde 型行列式的计算",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "Vandermonde",
+        "初等对称多项式"
+      ],
+      "path": "algebra/02-determinants/ALG-EX-005.md"
+    },
+    {
+      "id": "ALG-EX-006",
+      "title": "用 Cramer 法则解三元线性方程组",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "Cramer法则",
+        "线性方程组",
+        "代数余子式"
+      ],
+      "path": "algebra/02-determinants/ALG-EX-006.md"
+    },
+    {
+      "id": "ALG-EX-007",
+      "title": "用伴随矩阵判定可逆并求逆",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "矩阵",
+        "伴随矩阵",
+        "逆矩阵",
+        "代数余子式"
+      ],
+      "path": "algebra/02-determinants/ALG-EX-007.md"
+    },
+    {
+      "id": "ALG-EX-030",
+      "title": "初等变换与加边法计算行列式",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "加边法",
+        "初等变换",
+        "秩一更新"
+      ],
+      "path": "algebra/02-determinants/ALG-EX-030.md"
+    },
+    {
+      "id": "ALG-EX-031",
+      "title": "用行列式判定矩阵可逆并求逆",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "逆矩阵",
+        "行列式判据",
+        "伴随矩阵",
+        "含参矩阵"
+      ],
+      "path": "algebra/02-determinants/ALG-EX-031.md"
+    },
+    {
+      "id": "ALG-PROB-005",
+      "title": "三对角行列式的递推计算",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "行列式",
+        "三对角",
+        "递推"
+      ],
+      "path": "algebra/02-determinants/ALG-PROB-005.md"
+    },
+    {
+      "id": "ALG-PROB-006",
+      "title": "伴随矩阵与逆矩阵",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "伴随矩阵",
+        "逆矩阵"
+      ],
+      "path": "algebra/02-determinants/ALG-PROB-006.md"
+    },
+    {
+      "id": "ALG-PROB-007",
+      "title": "Cramer 法则综合应用",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "Cramer法则",
+        "线性方程组",
+        "多项式插值"
+      ],
+      "path": "algebra/02-determinants/ALG-PROB-007.md"
+    },
+    {
+      "id": "ALG-PROB-008",
+      "title": "行列式不等式与估阶",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "行列式",
+        "Hadamard不等式",
+        "不等式估计"
+      ],
+      "path": "algebra/02-determinants/ALG-PROB-008.md"
+    },
+    {
+      "id": "ALG-PROB-022",
+      "title": "行列式计算综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "加边法",
+        "初等变换",
+        "秩一更新"
+      ],
+      "path": "algebra/02-determinants/ALG-PROB-022.md"
+    },
+    {
+      "id": "ALG-PROB-026",
+      "title": "行列式与矩阵运算综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "矩阵运算",
+        "可逆矩阵"
+      ],
+      "path": "algebra/02-determinants/ALG-PROB-026.md"
+    },
+    {
+      "id": "ALG-THM-010",
+      "title": "行列式基本性质（多线性、反对称、行列对称）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "基本性质",
+        "多线性",
+        "反对称"
+      ],
+      "path": "algebra/02-determinants/ALG-THM-010.md"
+    },
+    {
+      "id": "ALG-THM-011",
+      "title": "按行（列）展开（Laplace 一行展开）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "Laplace展开",
+        "代数余子式"
+      ],
+      "path": "algebra/02-determinants/ALG-THM-011.md"
+    },
+    {
+      "id": "ALG-THM-012",
+      "title": "初等变换对行列式的影响",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "行列式",
+        "初等变换",
+        "高斯消元"
+      ],
+      "path": "algebra/02-determinants/ALG-THM-012.md"
+    },
+    {
+      "id": "ALG-THM-013",
+      "title": "Vandermonde 行列式求值",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "Vandermonde",
+        "求值公式",
+        "归纳法"
+      ],
+      "path": "algebra/02-determinants/ALG-THM-013.md"
+    },
+    {
+      "id": "ALG-THM-014",
+      "title": "Laplace 定理（按 k 行展开）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "行列式",
+        "Laplace",
+        "按k行展开",
+        "子式"
+      ],
+      "path": "algebra/02-determinants/ALG-THM-014.md"
+    },
+    {
+      "id": "ALG-THM-015",
+      "title": "行列式乘法定理",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "乘法",
+        "分块矩阵"
+      ],
+      "path": "algebra/02-determinants/ALG-THM-015.md"
+    },
+    {
+      "id": "ALG-THM-016",
+      "title": "Cramer 法则",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "线性方程组",
+        "Cramer法则",
+        "行列式",
+        "唯一解"
+      ],
+      "path": "algebra/02-determinants/ALG-THM-016.md"
+    },
+    {
+      "id": "ALG-THM-017",
+      "title": "矩阵可逆的充要条件（行列式刻画）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "矩阵",
+        "可逆",
+        "行列式",
+        "伴随矩阵"
+      ],
+      "path": "algebra/02-determinants/ALG-THM-017.md"
+    },
+    {
+      "id": "ALG-THM-018",
+      "title": "行列式的加边法（升阶法）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "02-determinants",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "计算技巧",
+        "加边法",
+        "矩阵行列式引理"
+      ],
+      "path": "algebra/02-determinants/ALG-THM-018.md"
+    },
+    {
+      "id": "ALG-DEF-016",
+      "title": "矩阵与矩阵的初等变换",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 1,
+      "tags": [
+        "矩阵",
+        "初等变换",
+        "初等矩阵"
+      ],
+      "path": "algebra/03-linear-equations/ALG-DEF-016.md"
+    },
+    {
+      "id": "ALG-DEF-017",
+      "title": "阶梯形与行简化阶梯形",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "矩阵",
+        "阶梯形",
+        "行简化"
+      ],
+      "path": "algebra/03-linear-equations/ALG-DEF-017.md"
+    },
+    {
+      "id": "ALG-DEF-018",
+      "title": "向量组的线性相关与线性无关",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "向量组",
+        "线性相关",
+        "线性无关"
+      ],
+      "path": "algebra/03-linear-equations/ALG-DEF-018.md"
+    },
+    {
+      "id": "ALG-DEF-019",
+      "title": "向量组的秩与极大线性无关组",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "向量组",
+        "秩",
+        "极大无关组"
+      ],
+      "path": "algebra/03-linear-equations/ALG-DEF-019.md"
+    },
+    {
+      "id": "ALG-DEF-020",
+      "title": "矩阵的秩",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "矩阵",
+        "秩"
+      ],
+      "path": "algebra/03-linear-equations/ALG-DEF-020.md"
+    },
+    {
+      "id": "ALG-DEF-021",
+      "title": "齐次 / 非齐次线性方程组与解集",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 1,
+      "tags": [
+        "线性方程组",
+        "齐次",
+        "非齐次",
+        "解集"
+      ],
+      "path": "algebra/03-linear-equations/ALG-DEF-021.md"
+    },
+    {
+      "id": "ALG-DEF-022",
+      "title": "基础解系",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "线性方程组",
+        "基础解系",
+        "解空间"
+      ],
+      "path": "algebra/03-linear-equations/ALG-DEF-022.md"
+    },
+    {
+      "id": "ALG-EX-008",
+      "title": "Gauss 消元求解线性方程组",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "线性方程组",
+        "Gauss消元",
+        "阶梯形"
+      ],
+      "path": "algebra/03-linear-equations/ALG-EX-008.md"
+    },
+    {
+      "id": "ALG-EX-009",
+      "title": "求向量组的秩与极大无关组",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "向量组",
+        "秩",
+        "极大无关组"
+      ],
+      "path": "algebra/03-linear-equations/ALG-EX-009.md"
+    },
+    {
+      "id": "ALG-EX-010",
+      "title": "求齐次方程组的基础解系",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "线性方程组",
+        "基础解系",
+        "解空间"
+      ],
+      "path": "algebra/03-linear-equations/ALG-EX-010.md"
+    },
+    {
+      "id": "ALG-EX-011",
+      "title": "含参数线性方程组的解的讨论",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "线性方程组",
+        "含参数",
+        "分类讨论"
+      ],
+      "path": "algebra/03-linear-equations/ALG-EX-011.md"
+    },
+    {
+      "id": "ALG-EX-032",
+      "title": "线性相关性与替换定理应用",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "线性相关",
+        "替换定理",
+        "秩"
+      ],
+      "path": "algebra/03-linear-equations/ALG-EX-032.md"
+    },
+    {
+      "id": "ALG-EX-033",
+      "title": "矩阵秩的性质与行秩等于列秩",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "矩阵",
+        "秩",
+        "行秩",
+        "列秩"
+      ],
+      "path": "algebra/03-linear-equations/ALG-EX-033.md"
+    },
+    {
+      "id": "ALG-EX-034",
+      "title": "齐次与非齐次方程组的解结构",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "线性方程组",
+        "解的结构",
+        "基础解系",
+        "非齐次"
+      ],
+      "path": "algebra/03-linear-equations/ALG-EX-034.md"
+    },
+    {
+      "id": "ALG-PROB-009",
+      "title": "秩与线性相关性综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "秩",
+        "线性相关",
+        "向量组"
+      ],
+      "path": "algebra/03-linear-equations/ALG-PROB-009.md"
+    },
+    {
+      "id": "ALG-PROB-010",
+      "title": "解的结构证明",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "线性方程组",
+        "解的结构",
+        "证明"
+      ],
+      "path": "algebra/03-linear-equations/ALG-PROB-010.md"
+    },
+    {
+      "id": "ALG-PROB-011",
+      "title": "含参数方程组分类讨论",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "线性方程组",
+        "含参数",
+        "分类讨论"
+      ],
+      "path": "algebra/03-linear-equations/ALG-PROB-011.md"
+    },
+    {
+      "id": "ALG-PROB-012",
+      "title": "秩不等式证明",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 5,
+      "tags": [
+        "秩",
+        "不等式",
+        "证明"
+      ],
+      "path": "algebra/03-linear-equations/ALG-PROB-012.md"
+    },
+    {
+      "id": "ALG-PROB-023",
+      "title": "秩与解结构综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "秩",
+        "解空间",
+        "综合",
+        "证明"
+      ],
+      "path": "algebra/03-linear-equations/ALG-PROB-023.md"
+    },
+    {
+      "id": "ALG-PROB-027",
+      "title": "矩阵乘积的秩不等式",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "矩阵的秩",
+        "秩不等式",
+        "线性映射"
+      ],
+      "path": "algebra/03-linear-equations/ALG-PROB-027.md"
+    },
+    {
+      "id": "ALG-THM-019",
+      "title": "Gauss 消元法",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "线性方程组",
+        "Gauss消元",
+        "行简化阶梯形"
+      ],
+      "path": "algebra/03-linear-equations/ALG-THM-019.md"
+    },
+    {
+      "id": "ALG-THM-020",
+      "title": "线性相关性判定（向量个数多于维数）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "向量组",
+        "线性相关",
+        "维数"
+      ],
+      "path": "algebra/03-linear-equations/ALG-THM-020.md"
+    },
+    {
+      "id": "ALG-THM-021",
+      "title": "替换定理（Steinitz exchange）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "向量组",
+        "替换定理",
+        "秩"
+      ],
+      "path": "algebra/03-linear-equations/ALG-THM-021.md"
+    },
+    {
+      "id": "ALG-THM-022",
+      "title": "行秩与列秩相等",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "矩阵",
+        "秩",
+        "行秩",
+        "列秩"
+      ],
+      "path": "algebra/03-linear-equations/ALG-THM-022.md"
+    },
+    {
+      "id": "ALG-THM-023",
+      "title": "秩的性质",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "矩阵",
+        "秩",
+        "性质",
+        "子式"
+      ],
+      "path": "algebra/03-linear-equations/ALG-THM-023.md"
+    },
+    {
+      "id": "ALG-THM-024",
+      "title": "齐次方程组有非零解的充要条件",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "线性方程组",
+        "齐次",
+        "解的存在性"
+      ],
+      "path": "algebra/03-linear-equations/ALG-THM-024.md"
+    },
+    {
+      "id": "ALG-THM-025",
+      "title": "齐次解空间维数公式",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "线性方程组",
+        "解空间",
+        "维数",
+        "基础解系"
+      ],
+      "path": "algebra/03-linear-equations/ALG-THM-025.md"
+    },
+    {
+      "id": "ALG-THM-026",
+      "title": "非齐次方程组的解结构（特解加齐次通解）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "线性方程组",
+        "非齐次",
+        "解的结构"
+      ],
+      "path": "algebra/03-linear-equations/ALG-THM-026.md"
+    },
+    {
+      "id": "ALG-THM-027",
+      "title": "相容性判定（系数矩阵与增广矩阵同秩）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "03-linear-equations",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "线性方程组",
+        "相容性",
+        "增广矩阵"
+      ],
+      "path": "algebra/03-linear-equations/ALG-THM-027.md"
+    },
+    {
+      "id": "ALG-DEF-023",
+      "title": "线性空间（向量空间）公理",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "线性空间",
+        "向量空间",
+        "公理化"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-DEF-023.md"
+    },
+    {
+      "id": "ALG-DEF-024",
+      "title": "子空间",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "子空间",
+        "线性空间",
+        "判别法"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-DEF-024.md"
+    },
+    {
+      "id": "ALG-DEF-025",
+      "title": "线性组合与张成（生成子空间）",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "线性组合",
+        "张成",
+        "生成子空间"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-DEF-025.md"
+    },
+    {
+      "id": "ALG-DEF-026",
+      "title": "基与维数",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "基",
+        "维数",
+        "有限维"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-DEF-026.md"
+    },
+    {
+      "id": "ALG-DEF-027",
+      "title": "向量的坐标",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "坐标",
+        "基",
+        "线性表示"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-DEF-027.md"
+    },
+    {
+      "id": "ALG-DEF-028",
+      "title": "基变换与过渡矩阵",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "基变换",
+        "过渡矩阵",
+        "坐标"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-DEF-028.md"
+    },
+    {
+      "id": "ALG-DEF-029",
+      "title": "子空间的和与直和",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "子空间",
+        "和",
+        "直和"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-DEF-029.md"
+    },
+    {
+      "id": "ALG-DEF-030",
+      "title": "线性空间的同构",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "同构",
+        "线性映射",
+        "结构"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-DEF-030.md"
+    },
+    {
+      "id": "ALG-DEF-031",
+      "title": "商空间（进阶）",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "商空间",
+        "子空间",
+        "等价类"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-DEF-031.md"
+    },
+    {
+      "id": "ALG-EX-012",
+      "title": "验证线性空间 / 子空间",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "线性空间",
+        "子空间",
+        "反例"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-EX-012.md"
+    },
+    {
+      "id": "ALG-EX-013",
+      "title": "求基、维数与坐标",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "基",
+        "维数",
+        "坐标"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-EX-013.md"
+    },
+    {
+      "id": "ALG-EX-014",
+      "title": "基变换与过渡矩阵计算",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "基变换",
+        "过渡矩阵",
+        "坐标变换"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-EX-014.md"
+    },
+    {
+      "id": "ALG-EX-035",
+      "title": "基、基扩充与子空间维数",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "基",
+        "基扩充",
+        "子空间维数"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-EX-035.md"
+    },
+    {
+      "id": "ALG-EX-036",
+      "title": "子空间的和、直和与维数公式",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "子空间",
+        "直和",
+        "维数公式"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-EX-036.md"
+    },
+    {
+      "id": "ALG-EX-037",
+      "title": "坐标变换、同构与补空间",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "坐标变换",
+        "同构",
+        "补空间"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-EX-037.md"
+    },
+    {
+      "id": "ALG-PROB-013",
+      "title": "子空间与张成证明",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "子空间",
+        "张成",
+        "反例"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-PROB-013.md"
+    },
+    {
+      "id": "ALG-PROB-014",
+      "title": "维数公式应用",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "维数",
+        "子空间",
+        "交"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-PROB-014.md"
+    },
+    {
+      "id": "ALG-PROB-015",
+      "title": "直和判定与构造",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "直和",
+        "判定",
+        "构造"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-PROB-015.md"
+    },
+    {
+      "id": "ALG-PROB-016",
+      "title": "同构的构造与证明",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "同构",
+        "商空间",
+        "构造"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-PROB-016.md"
+    },
+    {
+      "id": "ALG-PROB-024",
+      "title": "维数公式与直和综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "维数公式",
+        "直和",
+        "综合"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-PROB-024.md"
+    },
+    {
+      "id": "ALG-THM-028",
+      "title": "基的存在性与维数的唯一性",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "基",
+        "维数",
+        "存在性"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-THM-028.md"
+    },
+    {
+      "id": "ALG-THM-029",
+      "title": "基扩充定理",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "基扩充",
+        "线性无关",
+        "基"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-THM-029.md"
+    },
+    {
+      "id": "ALG-THM-030",
+      "title": "维数公式（子空间的和）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "维数公式",
+        "子空间",
+        "和"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-THM-030.md"
+    },
+    {
+      "id": "ALG-THM-031",
+      "title": "直和的等价判定",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "直和",
+        "等价判定",
+        "维数"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-THM-031.md"
+    },
+    {
+      "id": "ALG-THM-032",
+      "title": "坐标变换公式",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "坐标变换",
+        "过渡矩阵",
+        "换基"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-THM-032.md"
+    },
+    {
+      "id": "ALG-THM-033",
+      "title": "有限维线性空间同构当且仅当维数相等",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "同构",
+        "维数",
+        "不变量"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-THM-033.md"
+    },
+    {
+      "id": "ALG-THM-034",
+      "title": "子空间维数不超过全空间维数",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 1,
+      "tags": [
+        "维数",
+        "子空间",
+        "真子空间"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-THM-034.md"
+    },
+    {
+      "id": "ALG-THM-035",
+      "title": "补空间的存在性",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "04-linear-spaces",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "补空间",
+        "直和",
+        "基扩充"
+      ],
+      "path": "algebra/04-linear-spaces/ALG-THM-035.md"
+    },
+    {
+      "id": "ALG-DEF-032",
+      "title": "线性变换（线性映射）",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "线性映射",
+        "线性变换",
+        "线性结构"
+      ],
+      "path": "algebra/05-linear-maps/ALG-DEF-032.md"
+    },
+    {
+      "id": "ALG-DEF-033",
+      "title": "线性变换的矩阵表示",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "线性变换",
+        "矩阵表示",
+        "坐标"
+      ],
+      "path": "algebra/05-linear-maps/ALG-DEF-033.md"
+    },
+    {
+      "id": "ALG-DEF-034",
+      "title": "核与像（值域）",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "核",
+        "像",
+        "零空间",
+        "值域"
+      ],
+      "path": "algebra/05-linear-maps/ALG-DEF-034.md"
+    },
+    {
+      "id": "ALG-DEF-035",
+      "title": "特征值与特征向量",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "特征值",
+        "特征向量",
+        "特征子空间"
+      ],
+      "path": "algebra/05-linear-maps/ALG-DEF-035.md"
+    },
+    {
+      "id": "ALG-DEF-036",
+      "title": "特征多项式",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "特征多项式",
+        "特征值",
+        "相似不变量"
+      ],
+      "path": "algebra/05-linear-maps/ALG-DEF-036.md"
+    },
+    {
+      "id": "ALG-DEF-037",
+      "title": "相似矩阵",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "相似矩阵",
+        "相似变换",
+        "相似不变量"
+      ],
+      "path": "algebra/05-linear-maps/ALG-DEF-037.md"
+    },
+    {
+      "id": "ALG-DEF-038",
+      "title": "可对角化",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "可对角化",
+        "特征分解",
+        "几何重数"
+      ],
+      "path": "algebra/05-linear-maps/ALG-DEF-038.md"
+    },
+    {
+      "id": "ALG-DEF-039",
+      "title": "不变子空间、最小多项式与 Jordan 标准形",
+      "type": "definition",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "不变子空间",
+        "最小多项式",
+        "Jordan标准形"
+      ],
+      "path": "algebra/05-linear-maps/ALG-DEF-039.md"
+    },
+    {
+      "id": "ALG-EX-015",
+      "title": "求线性变换的矩阵、核与像",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "线性变换",
+        "矩阵表示",
+        "核与像",
+        "秩-零化度"
+      ],
+      "path": "algebra/05-linear-maps/ALG-EX-015.md"
+    },
+    {
+      "id": "ALG-EX-016",
+      "title": "求特征值、特征向量并对角化",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "特征值",
+        "特征向量",
+        "对角化",
+        "重数"
+      ],
+      "path": "algebra/05-linear-maps/ALG-EX-016.md"
+    },
+    {
+      "id": "ALG-EX-017",
+      "title": "Cayley–Hamilton 应用 / Jordan 标准形",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "Cayley-Hamilton",
+        "矩阵幂",
+        "逆矩阵",
+        "Jordan 标准形"
+      ],
+      "path": "algebra/05-linear-maps/ALG-EX-017.md"
+    },
+    {
+      "id": "ALG-EX-038",
+      "title": "线性变换矩阵表示与秩-零化度定理",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "矩阵表示",
+        "秩-零化度",
+        "相似不变量"
+      ],
+      "path": "algebra/05-linear-maps/ALG-EX-038.md"
+    },
+    {
+      "id": "ALG-EX-039",
+      "title": "特征值与最小多项式（Cayley–Hamilton、对角化判定）",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "特征值",
+        "最小多项式",
+        "Cayley-Hamilton",
+        "对角化"
+      ],
+      "path": "algebra/05-linear-maps/ALG-EX-039.md"
+    },
+    {
+      "id": "ALG-EX-040",
+      "title": "Jordan 标准形与实对称矩阵正交对角化",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "Jordan 标准形",
+        "广义特征向量",
+        "谱定理",
+        "正交对角化"
+      ],
+      "path": "algebra/05-linear-maps/ALG-EX-040.md"
+    },
+    {
+      "id": "ALG-PROB-017",
+      "title": "核、像与秩-零化度综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "核",
+        "像",
+        "秩-零化度",
+        "直和"
+      ],
+      "path": "algebra/05-linear-maps/ALG-PROB-017.md"
+    },
+    {
+      "id": "ALG-PROB-018",
+      "title": "对角化判定与计算",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "对角化",
+        "特征值",
+        "几何重数"
+      ],
+      "path": "algebra/05-linear-maps/ALG-PROB-018.md"
+    },
+    {
+      "id": "ALG-PROB-019",
+      "title": "最小多项式 / Cayley–Hamilton 综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "最小多项式",
+        "Cayley-Hamilton",
+        "幂等矩阵",
+        "对角化"
+      ],
+      "path": "algebra/05-linear-maps/ALG-PROB-019.md"
+    },
+    {
+      "id": "ALG-PROB-020",
+      "title": "Jordan 标准形 / 谱定理综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 5,
+      "tags": [
+        "Jordan 标准形",
+        "谱定理",
+        "正交对角化",
+        "正定矩阵"
+      ],
+      "path": "algebra/05-linear-maps/ALG-PROB-020.md"
+    },
+    {
+      "id": "ALG-PROB-025",
+      "title": "线性变换与对角化综合",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "对角化",
+        "Cayley-Hamilton",
+        "矩阵幂",
+        "秩-零化度"
+      ],
+      "path": "algebra/05-linear-maps/ALG-PROB-025.md"
+    },
+    {
+      "id": "ALG-PROB-028",
+      "title": "特征多项式与最小多项式的综合应用",
+      "type": "problem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "特征多项式",
+        "Cayley-Hamilton",
+        "最小多项式",
+        "可对角化"
+      ],
+      "path": "algebra/05-linear-maps/ALG-PROB-028.md"
+    },
+    {
+      "id": "ALG-THM-036",
+      "title": "线性变换与矩阵一一对应",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "线性变换",
+        "矩阵表示",
+        "同构"
+      ],
+      "path": "algebra/05-linear-maps/ALG-THM-036.md"
+    },
+    {
+      "id": "ALG-THM-037",
+      "title": "秩-零化度定理",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "秩",
+        "零化度",
+        "维数",
+        "线性映射"
+      ],
+      "path": "algebra/05-linear-maps/ALG-THM-037.md"
+    },
+    {
+      "id": "ALG-THM-038",
+      "title": "相似矩阵的不变量",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 2,
+      "tags": [
+        "相似矩阵",
+        "不变量",
+        "特征多项式",
+        "迹"
+      ],
+      "path": "algebra/05-linear-maps/ALG-THM-038.md"
+    },
+    {
+      "id": "ALG-THM-039",
+      "title": "不同特征值的特征向量线性无关",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "特征值",
+        "特征向量",
+        "线性无关"
+      ],
+      "path": "algebra/05-linear-maps/ALG-THM-039.md"
+    },
+    {
+      "id": "ALG-THM-040",
+      "title": "可对角化充要条件",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "可对角化",
+        "充要条件",
+        "几何重数",
+        "代数重数"
+      ],
+      "path": "algebra/05-linear-maps/ALG-THM-040.md"
+    },
+    {
+      "id": "ALG-THM-041",
+      "title": "Cayley–Hamilton 定理",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "Cayley-Hamilton",
+        "特征多项式",
+        "矩阵幂"
+      ],
+      "path": "algebra/05-linear-maps/ALG-THM-041.md"
+    },
+    {
+      "id": "ALG-THM-042",
+      "title": "最小多项式及其性质",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "最小多项式",
+        "特征多项式",
+        "可对角化"
+      ],
+      "path": "algebra/05-linear-maps/ALG-THM-042.md"
+    },
+    {
+      "id": "ALG-THM-043",
+      "title": "Jordan 标准形的存在与唯一",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 5,
+      "tags": [
+        "Jordan标准形",
+        "存在性",
+        "唯一性"
+      ],
+      "path": "algebra/05-linear-maps/ALG-THM-043.md"
+    },
+    {
+      "id": "ALG-THM-044",
+      "title": "实对称矩阵正交对角化（谱定理）",
+      "type": "theorem",
+      "subject": "algebra",
+      "chapter": "05-linear-maps",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "实对称矩阵",
+        "正交对角化",
+        "谱定理"
+      ],
+      "path": "algebra/05-linear-maps/ALG-THM-044.md"
+    },
+    {
+      "id": "ALG-EX-018",
+      "title": "斐波那契数列的矩阵解法与通项公式",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "矩阵",
+        "特征值",
+        "斐波那契",
+        "递推"
+      ],
+      "path": "algebra/06-interesting-problems/ALG-EX-018.md"
+    },
+    {
+      "id": "ALG-EX-019",
+      "title": "哈密顿-凯莱定理的若干妙用",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "Cayley-Hamilton",
+        "矩阵多项式",
+        "矩阵幂",
+        "逆矩阵"
+      ],
+      "path": "algebra/06-interesting-problems/ALG-EX-019.md"
+    },
+    {
+      "id": "ALG-EX-020",
+      "title": "范德蒙德行列式与多项式插值",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "行列式",
+        "范德蒙德",
+        "插值",
+        "多项式"
+      ],
+      "path": "algebra/06-interesting-problems/ALG-EX-020.md"
+    },
+    {
+      "id": "ALG-EX-021",
+      "title": "结式与判别式：方程何时有重根",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "结式",
+        "判别式",
+        "行列式",
+        "重根"
+      ],
+      "path": "algebra/06-interesting-problems/ALG-EX-021.md"
+    },
+    {
+      "id": "ALG-EX-022",
+      "title": "有限域上的线性空间与可逆矩阵计数",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "有限域",
+        "可逆矩阵",
+        "计数",
+        "基"
+      ],
+      "path": "algebra/06-interesting-problems/ALG-EX-022.md"
+    },
+    {
+      "id": "ALG-EX-023",
+      "title": "分块矩阵、舒尔补与行列式引理",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "分块矩阵",
+        "舒尔补",
+        "行列式",
+        "矩阵求逆"
+      ],
+      "path": "algebra/06-interesting-problems/ALG-EX-023.md"
+    },
+    {
+      "id": "ALG-EX-024",
+      "title": "迹、特征值与牛顿恒等式",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "特征多项式",
+        "迹",
+        "牛顿恒等式",
+        "对称多项式"
+      ],
+      "path": "algebra/06-interesting-problems/ALG-EX-024.md"
+    },
+    {
+      "id": "ALG-EX-025",
+      "title": "可交换矩阵的同时三角化",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "交换矩阵",
+        "三角化",
+        "特征向量",
+        "不变子空间"
+      ],
+      "path": "algebra/06-interesting-problems/ALG-EX-025.md"
+    },
+    {
+      "id": "ALG-EX-026",
+      "title": "三阶幻方的线性代数结构",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "线性方程组",
+        "幻方",
+        "零空间",
+        "维数"
+      ],
+      "path": "algebra/06-interesting-problems/ALG-EX-026.md"
+    },
+    {
+      "id": "ALG-EX-027",
+      "title": "欧拉四平方和恒等式与四元数",
+      "type": "example",
+      "subject": "algebra",
+      "chapter": "06-interesting-problems",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "四元数",
+        "四平方和",
+        "矩阵",
+        "行列式"
+      ],
+      "path": "algebra/06-interesting-problems/ALG-EX-027.md"
+    },
+    {
       "id": "CROSS-001",
       "title": "数列收敛与线性递推：单调有界与矩阵谱半径的桥接",
       "type": "definition",
       "subject": "cross",
       "chapter": "_cross",
-      "status": "draft",
+      "status": "stable",
       "difficulty": 3,
       "tags": [
         "跨课",
         "极限",
-        "线性递推"
+        "线性递推",
+        "谱半径"
       ],
       "path": "_cross/CROSS-001.md"
+    },
+    {
+      "id": "CROSS-002",
+      "title": "线性方程组的迭代解法：压缩映射与谱半径",
+      "type": "definition",
+      "subject": "cross",
+      "chapter": "_cross",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "跨课",
+        "迭代法",
+        "谱半径",
+        "收敛性"
+      ],
+      "path": "_cross/CROSS-002.md"
+    },
+    {
+      "id": "CROSS-003",
+      "title": "柯西-施瓦茨不等式的三种面孔",
+      "type": "definition",
+      "subject": "cross",
+      "chapter": "_cross",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "跨课",
+        "柯西-施瓦茨",
+        "内积",
+        "积分不等式"
+      ],
+      "path": "_cross/CROSS-003.md"
+    },
+    {
+      "id": "CROSS-004",
+      "title": "朗斯基行列式与函数的线性无关",
+      "type": "definition",
+      "subject": "cross",
+      "chapter": "_cross",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "跨课",
+        "朗斯基行列式",
+        "线性无关",
+        "微分方程"
+      ],
+      "path": "_cross/CROSS-004.md"
+    },
+    {
+      "id": "CROSS-005",
+      "title": "傅里叶级数与正交基",
+      "type": "definition",
+      "subject": "cross",
+      "chapter": "_cross",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "跨课",
+        "傅里叶级数",
+        "正交基",
+        "内积空间"
+      ],
+      "path": "_cross/CROSS-005.md"
+    },
+    {
+      "id": "CROSS-006",
+      "title": "矩阵指数与常系数线性微分方程组",
+      "type": "definition",
+      "subject": "cross",
+      "chapter": "_cross",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "跨课",
+        "矩阵指数",
+        "微分方程组",
+        "若尔当标准形"
+      ],
+      "path": "_cross/CROSS-006.md"
+    },
+    {
+      "id": "CROSS-007",
+      "title": "正定矩阵、二次型与极值判定",
+      "type": "definition",
+      "subject": "cross",
+      "chapter": "_cross",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "跨课",
+        "正定矩阵",
+        "二次型",
+        "极值"
+      ],
+      "path": "_cross/CROSS-007.md"
+    },
+    {
+      "id": "CROSS-008",
+      "title": "范数等价性与极限",
+      "type": "definition",
+      "subject": "cross",
+      "chapter": "_cross",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "跨课",
+        "范数",
+        "等价性",
+        "极限"
+      ],
+      "path": "_cross/CROSS-008.md"
+    },
+    {
+      "id": "CROSS-009",
+      "title": "魏尔斯特拉斯逼近定理与线性空间的基",
+      "type": "definition",
+      "subject": "cross",
+      "chapter": "_cross",
+      "status": "stable",
+      "difficulty": 4,
+      "tags": [
+        "跨课",
+        "逼近定理",
+        "多项式",
+        "一致连续"
+      ],
+      "path": "_cross/CROSS-009.md"
+    },
+    {
+      "id": "CROSS-010",
+      "title": "生成函数：数列与幂级数的代数化",
+      "type": "definition",
+      "subject": "cross",
+      "chapter": "_cross",
+      "status": "stable",
+      "difficulty": 3,
+      "tags": [
+        "跨课",
+        "生成函数",
+        "幂级数",
+        "递推"
+      ],
+      "path": "_cross/CROSS-010.md"
     }
   ],
   "edges": [
@@ -2278,6 +5052,121 @@
     {
       "from": "ANL-EX-003",
       "to": "ANL-EX-001",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-030",
+      "to": "ANL-DEF-004",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-030",
+      "to": "ANL-DEF-005",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-030",
+      "to": "ANL-THM-001",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-030",
+      "to": "ANL-THM-002",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-030",
+      "to": "ANL-THM-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-030",
+      "to": "ANL-THM-001",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-030",
+      "to": "ANL-THM-002",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-030",
+      "to": "ANL-THM-003",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-030",
+      "to": "ANL-EX-003",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-030",
+      "to": "ANL-THM-004",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-DEF-002",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-DEF-004",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-DEF-005",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-DEF-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-THM-001",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-THM-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-THM-007",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-THM-008",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-THM-007",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-THM-008",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-PROB-005",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-PROB-007",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-031",
+      "to": "ANL-PROB-008",
       "kind": "related"
     },
     {
@@ -2703,6 +5592,76 @@
     {
       "from": "ANL-EX-007",
       "to": "ANL-PROB-031",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-032",
+      "to": "ANL-DEF-008",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-032",
+      "to": "ANL-THM-009",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-032",
+      "to": "ANL-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-032",
+      "to": "ANL-THM-009",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-032",
+      "to": "ANL-THM-010",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-032",
+      "to": "ANL-EX-005",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-032",
+      "to": "ANL-THM-011",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-033",
+      "to": "ANL-DEF-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-033",
+      "to": "ANL-THM-013",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-033",
+      "to": "ANL-THM-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-033",
+      "to": "ANL-THM-013",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-033",
+      "to": "ANL-THM-014",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-033",
+      "to": "ANL-PROB-003",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-033",
+      "to": "ANL-THM-015",
       "kind": "related"
     },
     {
@@ -3211,6 +6170,151 @@
       "kind": "related"
     },
     {
+      "from": "ANL-EX-034",
+      "to": "ANL-DEF-008",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-034",
+      "to": "ANL-DEF-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-034",
+      "to": "ANL-THM-016",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-034",
+      "to": "ANL-THM-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-034",
+      "to": "ANL-THM-018",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-034",
+      "to": "ANL-THM-016",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-034",
+      "to": "ANL-THM-017",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-034",
+      "to": "ANL-EX-008",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-034",
+      "to": "ANL-EX-009",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-035",
+      "to": "ANL-DEF-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-035",
+      "to": "ANL-DEF-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-035",
+      "to": "ANL-THM-013",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-035",
+      "to": "ANL-THM-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-035",
+      "to": "ANL-THM-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-035",
+      "to": "ANL-THM-021",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-035",
+      "to": "ANL-THM-019",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-035",
+      "to": "ANL-THM-021",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-035",
+      "to": "ANL-THM-022",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-035",
+      "to": "ANL-EX-008",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-036",
+      "to": "ANL-DEF-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-036",
+      "to": "ANL-DEF-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-036",
+      "to": "ANL-THM-023",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-036",
+      "to": "ANL-THM-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-036",
+      "to": "ANL-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-036",
+      "to": "ANL-THM-023",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-036",
+      "to": "ANL-THM-024",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-036",
+      "to": "ANL-THM-025",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-036",
+      "to": "ANL-THM-022",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-036",
+      "to": "ANL-PROB-013",
+      "kind": "related"
+    },
+    {
       "from": "ANL-PROB-011",
       "to": "ANL-DEF-014",
       "kind": "depends"
@@ -3292,6 +6396,66 @@
     },
     {
       "from": "ANL-PROB-014",
+      "to": "ANL-EX-010",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-PROB-032",
+      "to": "ANL-DEF-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-032",
+      "to": "ANL-DEF-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-032",
+      "to": "ANL-DEF-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-032",
+      "to": "ANL-THM-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-032",
+      "to": "ANL-THM-023",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-032",
+      "to": "ANL-THM-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-032",
+      "to": "ANL-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-032",
+      "to": "ANL-THM-023",
+      "kind": "tests"
+    },
+    {
+      "from": "ANL-PROB-032",
+      "to": "ANL-THM-024",
+      "kind": "tests"
+    },
+    {
+      "from": "ANL-PROB-032",
+      "to": "ANL-THM-025",
+      "kind": "tests"
+    },
+    {
+      "from": "ANL-PROB-032",
+      "to": "ANL-PROB-013",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-PROB-032",
       "to": "ANL-EX-010",
       "kind": "related"
     },
@@ -3828,6 +6992,171 @@
     {
       "from": "ANL-EX-015",
       "to": "ANL-EX-014",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-DEF-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-DEF-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-THM-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-THM-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-THM-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-THM-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-THM-026",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-THM-027",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-THM-028",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-EX-011",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-037",
+      "to": "ANL-PROB-015",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-038",
+      "to": "ANL-DEF-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-038",
+      "to": "ANL-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-038",
+      "to": "ANL-THM-013",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-038",
+      "to": "ANL-THM-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-038",
+      "to": "ANL-THM-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-038",
+      "to": "ANL-THM-030",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-038",
+      "to": "ANL-THM-029",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-038",
+      "to": "ANL-THM-030",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-038",
+      "to": "ANL-PROB-018",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-038",
+      "to": "ANL-THM-031",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-039",
+      "to": "ANL-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-039",
+      "to": "ANL-DEF-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-039",
+      "to": "ANL-THM-018",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-039",
+      "to": "ANL-THM-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-039",
+      "to": "ANL-THM-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-039",
+      "to": "ANL-THM-031",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-039",
+      "to": "ANL-THM-032",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-039",
+      "to": "ANL-THM-031",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-039",
+      "to": "ANL-THM-032",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-039",
+      "to": "ANL-PROB-019",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-039",
+      "to": "ANL-EX-011",
       "kind": "related"
     },
     {
@@ -4496,6 +7825,106 @@
       "kind": "related"
     },
     {
+      "from": "ANL-EX-040",
+      "to": "ANL-DEF-033",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-040",
+      "to": "ANL-THM-007",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-040",
+      "to": "ANL-THM-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-040",
+      "to": "ANL-THM-037",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-040",
+      "to": "ANL-THM-036",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-040",
+      "to": "ANL-THM-037",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-040",
+      "to": "ANL-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-040",
+      "to": "ANL-PROB-020",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-DEF-033",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-DEF-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-DEF-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-THM-037",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-THM-042",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-THM-043",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-THM-044",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-THM-042",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-THM-043",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-THM-044",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-PROB-022",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-041",
+      "to": "ANL-EX-040",
+      "kind": "related"
+    },
+    {
       "from": "ANL-PROB-020",
       "to": "ANL-THM-038",
       "kind": "depends"
@@ -4613,6 +8042,111 @@
     {
       "from": "ANL-PROB-023",
       "to": "ANL-EX-019",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-PROB-033",
+      "to": "ANL-DEF-033",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-033",
+      "to": "ANL-THM-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-033",
+      "to": "ANL-THM-038",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-033",
+      "to": "ANL-THM-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-033",
+      "to": "ANL-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-033",
+      "to": "ANL-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-033",
+      "to": "ANL-THM-039",
+      "kind": "tests"
+    },
+    {
+      "from": "ANL-PROB-033",
+      "to": "ANL-THM-040",
+      "kind": "tests"
+    },
+    {
+      "from": "ANL-PROB-033",
+      "to": "ANL-THM-041",
+      "kind": "tests"
+    },
+    {
+      "from": "ANL-PROB-033",
+      "to": "ANL-EX-018",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-PROB-033",
+      "to": "ANL-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-PROB-034",
+      "to": "ANL-THM-038",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-034",
+      "to": "ANL-THM-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-034",
+      "to": "ANL-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-PROB-034",
+      "to": "ANL-THM-038",
+      "kind": "tests"
+    },
+    {
+      "from": "ANL-PROB-034",
+      "to": "ANL-THM-039",
+      "kind": "tests"
+    },
+    {
+      "from": "ANL-PROB-034",
+      "to": "ANL-THM-040",
+      "kind": "tests"
+    },
+    {
+      "from": "ANL-PROB-034",
+      "to": "ANL-THM-041",
+      "kind": "tests"
+    },
+    {
+      "from": "ANL-PROB-034",
+      "to": "ANL-THM-042",
+      "kind": "tests"
+    },
+    {
+      "from": "ANL-PROB-034",
+      "to": "ANL-THM-041",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-PROB-034",
+      "to": "ANL-THM-042",
       "kind": "related"
     },
     {
@@ -4846,6 +8380,336 @@
       "kind": "related"
     },
     {
+      "from": "ANL-EX-020",
+      "to": "ANL-DEF-037",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-020",
+      "to": "ANL-EX-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-020",
+      "to": "ANL-THM-045",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-020",
+      "to": "ANL-THM-046",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-020",
+      "to": "ANL-THM-046",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-020",
+      "to": "ANL-EX-013",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-020",
+      "to": "ANL-EX-027",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-021",
+      "to": "ANL-THM-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-021",
+      "to": "ANL-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-021",
+      "to": "ANL-EX-016",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-021",
+      "to": "ANL-THM-006",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-021",
+      "to": "ANL-EX-022",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-021",
+      "to": "ANL-EX-029",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-022",
+      "to": "ANL-EX-013",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-022",
+      "to": "ANL-THM-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-022",
+      "to": "ANL-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-022",
+      "to": "ANL-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-022",
+      "to": "ANL-THM-006",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-022",
+      "to": "ANL-EX-021",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-022",
+      "to": "ANL-EX-026",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-023",
+      "to": "ANL-DEF-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-023",
+      "to": "ANL-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-023",
+      "to": "ANL-THM-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-023",
+      "to": "ANL-THM-015",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-023",
+      "to": "ANL-EX-024",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-023",
+      "to": "ANL-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-024",
+      "to": "ANL-THM-044",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-024",
+      "to": "ANL-THM-045",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-024",
+      "to": "ANL-DEF-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-024",
+      "to": "ANL-THM-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-024",
+      "to": "ANL-THM-045",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-024",
+      "to": "ANL-EX-023",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-024",
+      "to": "ANL-EX-008",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-025",
+      "to": "ANL-THM-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-025",
+      "to": "ANL-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-025",
+      "to": "ANL-PROB-016",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-025",
+      "to": "ANL-EX-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-025",
+      "to": "ANL-THM-035",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-025",
+      "to": "ANL-EX-015",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-025",
+      "to": "ANL-PROB-019",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-026",
+      "to": "ANL-THM-044",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-026",
+      "to": "ANL-THM-045",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-026",
+      "to": "ANL-THM-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-026",
+      "to": "ANL-EX-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-026",
+      "to": "ANL-THM-045",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-026",
+      "to": "ANL-EX-022",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-026",
+      "to": "ANL-EX-025",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-027",
+      "to": "ANL-THM-042",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-027",
+      "to": "ANL-THM-046",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-027",
+      "to": "ANL-EX-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-027",
+      "to": "ANL-THM-045",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-027",
+      "to": "ANL-THM-046",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-027",
+      "to": "ANL-EX-020",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-027",
+      "to": "ANL-THM-043",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-028",
+      "to": "ANL-DEF-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-028",
+      "to": "ANL-THM-020",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-028",
+      "to": "ANL-THM-013",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-028",
+      "to": "ANL-THM-020",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-028",
+      "to": "ANL-EX-023",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-028",
+      "to": "ANL-THM-021",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-029",
+      "to": "ANL-EX-016",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-029",
+      "to": "ANL-THM-038",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-029",
+      "to": "ANL-THM-005",
+      "kind": "depends"
+    },
+    {
+      "from": "ANL-EX-029",
+      "to": "ANL-THM-038",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ANL-EX-029",
+      "to": "ANL-EX-021",
+      "kind": "related"
+    },
+    {
+      "from": "ANL-EX-029",
+      "to": "ANL-EX-016",
+      "kind": "related"
+    },
+    {
       "from": "ALG-DEF-001",
       "to": "ALG-DEF-002",
       "kind": "related"
@@ -4901,6 +8765,486 @@
       "kind": "related"
     },
     {
+      "from": "ALG-DEF-005",
+      "to": "ALG-DEF-002",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-005",
+      "to": "ALG-DEF-004",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-005",
+      "to": "ALG-THM-006",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-006",
+      "to": "ALG-DEF-001",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-006",
+      "to": "ALG-THM-004",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-006",
+      "to": "ALG-THM-005",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-007",
+      "to": "ALG-DEF-001",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-007",
+      "to": "ALG-THM-002",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-008",
+      "to": "ALG-DEF-001",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-008",
+      "to": "ALG-THM-002",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-001",
+      "to": "ALG-THM-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-001",
+      "to": "ALG-DEF-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-001",
+      "to": "ALG-THM-001",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-001",
+      "to": "ALG-THM-003",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-001",
+      "to": "ALG-DEF-003",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-001",
+      "to": "ALG-EX-028",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-002",
+      "to": "ALG-DEF-005",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-002",
+      "to": "ALG-THM-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-002",
+      "to": "ALG-THM-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-002",
+      "to": "ALG-THM-006",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-002",
+      "to": "ALG-DEF-005",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-002",
+      "to": "ALG-EX-003",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-003",
+      "to": "ALG-THM-009",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-003",
+      "to": "ALG-DEF-007",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-003",
+      "to": "ALG-DEF-004",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-003",
+      "to": "ALG-THM-009",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-003",
+      "to": "ALG-DEF-004",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-003",
+      "to": "ALG-THM-007",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-028",
+      "to": "ALG-DEF-001",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-028",
+      "to": "ALG-DEF-002",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-028",
+      "to": "ALG-THM-001",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-028",
+      "to": "ALG-THM-004",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-028",
+      "to": "ALG-THM-005",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-028",
+      "to": "ALG-THM-001",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-028",
+      "to": "ALG-THM-004",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-028",
+      "to": "ALG-THM-005",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-028",
+      "to": "ALG-EX-001",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-028",
+      "to": "ALG-PROB-003",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-029",
+      "to": "ALG-DEF-001",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-029",
+      "to": "ALG-DEF-004",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-029",
+      "to": "ALG-THM-002",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-029",
+      "to": "ALG-THM-004",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-029",
+      "to": "ALG-THM-007",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-029",
+      "to": "ALG-THM-008",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-029",
+      "to": "ALG-THM-002",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-029",
+      "to": "ALG-THM-007",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-029",
+      "to": "ALG-THM-008",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-029",
+      "to": "ALG-EX-003",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-029",
+      "to": "ALG-PROB-002",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-001",
+      "to": "ALG-DEF-002",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-001",
+      "to": "ALG-DEF-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-001",
+      "to": "ALG-THM-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-001",
+      "to": "ALG-DEF-002",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-001",
+      "to": "ALG-DEF-003",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-001",
+      "to": "ALG-THM-003",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-001",
+      "to": "ALG-PROB-021",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-001",
+      "to": "ALG-THM-002",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-002",
+      "to": "ALG-DEF-004",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-002",
+      "to": "ALG-THM-002",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-002",
+      "to": "ALG-THM-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-002",
+      "to": "ALG-DEF-004",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-002",
+      "to": "ALG-THM-002",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-002",
+      "to": "ALG-THM-003",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-002",
+      "to": "ALG-PROB-021",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-002",
+      "to": "ALG-EX-029",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-003",
+      "to": "ALG-DEF-005",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-003",
+      "to": "ALG-DEF-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-003",
+      "to": "ALG-THM-004",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-003",
+      "to": "ALG-THM-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-003",
+      "to": "ALG-THM-007",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-003",
+      "to": "ALG-DEF-005",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-003",
+      "to": "ALG-DEF-006",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-003",
+      "to": "ALG-THM-004",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-003",
+      "to": "ALG-THM-006",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-003",
+      "to": "ALG-EX-002",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-003",
+      "to": "ALG-PROB-002",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-004",
+      "to": "ALG-DEF-008",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-004",
+      "to": "ALG-DEF-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-004",
+      "to": "ALG-DEF-008",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-004",
+      "to": "ALG-DEF-006",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-004",
+      "to": "ALG-THM-005",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-DEF-002",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-DEF-004",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-DEF-005",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-DEF-007",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-THM-002",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-THM-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-THM-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-THM-009",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-THM-002",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-THM-009",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-DEF-004",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-THM-006",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-EX-003",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-PROB-002",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-021",
+      "to": "ALG-EX-029",
+      "kind": "related"
+    },
+    {
       "from": "ALG-THM-001",
       "to": "ALG-DEF-001",
       "kind": "depends"
@@ -4909,6 +9253,11 @@
       "from": "ALG-THM-001",
       "to": "ALG-DEF-002",
       "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-001",
+      "to": "ALG-THM-004",
+      "kind": "corollaries"
     },
     {
       "from": "ALG-THM-001",
@@ -4946,6 +9295,16 @@
       "kind": "related"
     },
     {
+      "from": "ALG-THM-002",
+      "to": "ALG-THM-003",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-002",
+      "to": "ALG-EX-029",
+      "kind": "related"
+    },
+    {
       "from": "ALG-THM-003",
       "to": "ALG-DEF-003",
       "kind": "depends"
@@ -4966,6 +9325,4291 @@
       "kind": "related"
     },
     {
+      "from": "ALG-THM-004",
+      "to": "ALG-THM-001",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-004",
+      "to": "ALG-DEF-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-004",
+      "to": "ALG-THM-005",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-004",
+      "to": "ALG-THM-005",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-004",
+      "to": "ALG-DEF-005",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-005",
+      "to": "ALG-THM-004",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-005",
+      "to": "ALG-DEF-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-005",
+      "to": "ALG-THM-007",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-006",
+      "to": "ALG-DEF-005",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-006",
+      "to": "ALG-THM-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-006",
+      "to": "ALG-DEF-004",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-007",
+      "to": "ALG-DEF-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-007",
+      "to": "ALG-THM-008",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-007",
+      "to": "ALG-THM-005",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-007",
+      "to": "ALG-THM-009",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-008",
+      "to": "ALG-THM-007",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-008",
+      "to": "ALG-DEF-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-008",
+      "to": "ALG-DEF-004",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-008",
+      "to": "ALG-THM-005",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-009",
+      "to": "ALG-DEF-007",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-009",
+      "to": "ALG-DEF-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-009",
+      "to": "ALG-THM-002",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-009",
+      "to": "ALG-THM-007",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-009",
+      "to": "ALG-DEF-010",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-009",
+      "to": "ALG-THM-010",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-010",
+      "to": "ALG-DEF-009",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-010",
+      "to": "ALG-DEF-011",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-010",
+      "to": "ALG-DEF-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-010",
+      "to": "ALG-THM-010",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-011",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-011",
+      "to": "ALG-DEF-012",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-011",
+      "to": "ALG-DEF-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-011",
+      "to": "ALG-THM-011",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-012",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-012",
+      "to": "ALG-DEF-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-012",
+      "to": "ALG-DEF-011",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-012",
+      "to": "ALG-THM-014",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-013",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-013",
+      "to": "ALG-DEF-010",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-013",
+      "to": "ALG-THM-010",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-013",
+      "to": "ALG-THM-012",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-014",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-014",
+      "to": "ALG-THM-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-014",
+      "to": "ALG-EX-005",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-014",
+      "to": "ALG-EX-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-015",
+      "to": "ALG-DEF-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-015",
+      "to": "ALG-THM-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-015",
+      "to": "ALG-THM-017",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-015",
+      "to": "ALG-EX-007",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-015",
+      "to": "ALG-PROB-006",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-004",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-004",
+      "to": "ALG-THM-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-004",
+      "to": "ALG-THM-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-004",
+      "to": "ALG-THM-010",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-004",
+      "to": "ALG-THM-011",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-004",
+      "to": "ALG-THM-012",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-004",
+      "to": "ALG-EX-030",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-004",
+      "to": "ALG-PROB-022",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-005",
+      "to": "ALG-DEF-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-005",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-005",
+      "to": "ALG-THM-013",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-005",
+      "to": "ALG-THM-013",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-005",
+      "to": "ALG-DEF-014",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-005",
+      "to": "ALG-EX-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-005",
+      "to": "ALG-PROB-022",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-006",
+      "to": "ALG-DEF-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-006",
+      "to": "ALG-THM-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-006",
+      "to": "ALG-THM-016",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-006",
+      "to": "ALG-THM-016",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-006",
+      "to": "ALG-THM-017",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-006",
+      "to": "ALG-EX-031",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-006",
+      "to": "ALG-PROB-007",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-007",
+      "to": "ALG-DEF-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-007",
+      "to": "ALG-THM-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-007",
+      "to": "ALG-THM-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-007",
+      "to": "ALG-DEF-015",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-007",
+      "to": "ALG-THM-017",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-007",
+      "to": "ALG-EX-031",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-007",
+      "to": "ALG-PROB-006",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-030",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-030",
+      "to": "ALG-THM-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-030",
+      "to": "ALG-THM-018",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-030",
+      "to": "ALG-THM-012",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-030",
+      "to": "ALG-THM-018",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-030",
+      "to": "ALG-EX-004",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-030",
+      "to": "ALG-PROB-022",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-031",
+      "to": "ALG-DEF-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-031",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-031",
+      "to": "ALG-THM-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-031",
+      "to": "ALG-THM-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-031",
+      "to": "ALG-THM-017",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-031",
+      "to": "ALG-THM-012",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-031",
+      "to": "ALG-THM-010",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-031",
+      "to": "ALG-EX-007",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-031",
+      "to": "ALG-PROB-006",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-005",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-005",
+      "to": "ALG-THM-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-005",
+      "to": "ALG-THM-011",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-005",
+      "to": "ALG-THM-010",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-005",
+      "to": "ALG-THM-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-006",
+      "to": "ALG-DEF-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-006",
+      "to": "ALG-THM-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-006",
+      "to": "ALG-THM-017",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-006",
+      "to": "ALG-DEF-015",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-006",
+      "to": "ALG-THM-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-007",
+      "to": "ALG-THM-016",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-007",
+      "to": "ALG-THM-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-007",
+      "to": "ALG-THM-013",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-007",
+      "to": "ALG-THM-016",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-007",
+      "to": "ALG-THM-013",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-007",
+      "to": "ALG-EX-006",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-008",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-008",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-008",
+      "to": "ALG-THM-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-008",
+      "to": "ALG-DEF-010",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-008",
+      "to": "ALG-THM-010",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-008",
+      "to": "ALG-THM-015",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-022",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-022",
+      "to": "ALG-THM-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-022",
+      "to": "ALG-THM-018",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-022",
+      "to": "ALG-THM-010",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-022",
+      "to": "ALG-THM-012",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-022",
+      "to": "ALG-THM-018",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-022",
+      "to": "ALG-EX-030",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-022",
+      "to": "ALG-EX-004",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-026",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-026",
+      "to": "ALG-THM-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-026",
+      "to": "ALG-THM-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-026",
+      "to": "ALG-THM-010",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-026",
+      "to": "ALG-THM-015",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-026",
+      "to": "ALG-THM-017",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-026",
+      "to": "ALG-THM-011",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-026",
+      "to": "ALG-THM-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-010",
+      "to": "ALG-DEF-009",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-010",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-010",
+      "to": "ALG-DEF-013",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-010",
+      "to": "ALG-THM-012",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-010",
+      "to": "ALG-DEF-009",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-010",
+      "to": "ALG-DEF-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-011",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-011",
+      "to": "ALG-DEF-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-011",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-011",
+      "to": "ALG-THM-014",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-011",
+      "to": "ALG-THM-016",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-011",
+      "to": "ALG-DEF-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-011",
+      "to": "ALG-THM-014",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-011",
+      "to": "ALG-THM-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-012",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-012",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-012",
+      "to": "ALG-THM-013",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-012",
+      "to": "ALG-DEF-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-012",
+      "to": "ALG-THM-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-012",
+      "to": "ALG-THM-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-013",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-013",
+      "to": "ALG-DEF-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-013",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-013",
+      "to": "ALG-THM-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-013",
+      "to": "ALG-EX-005",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-013",
+      "to": "ALG-EX-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-014",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-014",
+      "to": "ALG-DEF-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-014",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-014",
+      "to": "ALG-THM-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-014",
+      "to": "ALG-DEF-012",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-014",
+      "to": "ALG-EX-023",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-014",
+      "to": "ALG-THM-011",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-015",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-015",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-015",
+      "to": "ALG-THM-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-015",
+      "to": "ALG-THM-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-015",
+      "to": "ALG-THM-017",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-015",
+      "to": "ALG-THM-017",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-015",
+      "to": "ALG-THM-038",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-016",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-016",
+      "to": "ALG-DEF-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-016",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-016",
+      "to": "ALG-THM-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-016",
+      "to": "ALG-THM-017",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-016",
+      "to": "ALG-EX-006",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-016",
+      "to": "ALG-PROB-007",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-017",
+      "to": "ALG-DEF-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-017",
+      "to": "ALG-THM-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-017",
+      "to": "ALG-THM-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-017",
+      "to": "ALG-DEF-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-017",
+      "to": "ALG-DEF-018",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-017",
+      "to": "ALG-DEF-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-017",
+      "to": "ALG-THM-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-017",
+      "to": "ALG-THM-022",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-017",
+      "to": "ALG-THM-024",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-017",
+      "to": "ALG-THM-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-018",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-018",
+      "to": "ALG-DEF-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-018",
+      "to": "ALG-THM-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-018",
+      "to": "ALG-THM-011",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-018",
+      "to": "ALG-EX-023",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-018",
+      "to": "ALG-EX-030",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-018",
+      "to": "ALG-PROB-005",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-016",
+      "to": "ALG-DEF-017",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-016",
+      "to": "ALG-THM-019",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-017",
+      "to": "ALG-DEF-016",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-017",
+      "to": "ALG-THM-019",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-017",
+      "to": "ALG-DEF-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-018",
+      "to": "ALG-DEF-019",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-018",
+      "to": "ALG-THM-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-019",
+      "to": "ALG-DEF-018",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-019",
+      "to": "ALG-THM-021",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-019",
+      "to": "ALG-DEF-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-020",
+      "to": "ALG-DEF-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-020",
+      "to": "ALG-DEF-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-020",
+      "to": "ALG-THM-022",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-020",
+      "to": "ALG-THM-023",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-021",
+      "to": "ALG-DEF-016",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-021",
+      "to": "ALG-DEF-022",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-021",
+      "to": "ALG-THM-026",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-022",
+      "to": "ALG-DEF-021",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-022",
+      "to": "ALG-DEF-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-022",
+      "to": "ALG-THM-025",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-022",
+      "to": "ALG-THM-026",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-008",
+      "to": "ALG-THM-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-008",
+      "to": "ALG-DEF-021",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-008",
+      "to": "ALG-THM-019",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-008",
+      "to": "ALG-DEF-017",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-008",
+      "to": "ALG-DEF-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-009",
+      "to": "ALG-DEF-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-009",
+      "to": "ALG-DEF-020",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-009",
+      "to": "ALG-THM-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-009",
+      "to": "ALG-DEF-019",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-009",
+      "to": "ALG-THM-022",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-009",
+      "to": "ALG-DEF-018",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-009",
+      "to": "ALG-EX-032",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-010",
+      "to": "ALG-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-010",
+      "to": "ALG-DEF-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-010",
+      "to": "ALG-THM-025",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-010",
+      "to": "ALG-DEF-022",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-010",
+      "to": "ALG-DEF-021",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-010",
+      "to": "ALG-EX-034",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-011",
+      "to": "ALG-THM-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-011",
+      "to": "ALG-THM-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-011",
+      "to": "ALG-THM-027",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-011",
+      "to": "ALG-THM-026",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-011",
+      "to": "ALG-PROB-011",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-011",
+      "to": "ALG-DEF-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-032",
+      "to": "ALG-DEF-018",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-032",
+      "to": "ALG-DEF-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-032",
+      "to": "ALG-THM-020",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-032",
+      "to": "ALG-THM-021",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-032",
+      "to": "ALG-THM-020",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-032",
+      "to": "ALG-THM-021",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-032",
+      "to": "ALG-EX-009",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-032",
+      "to": "ALG-THM-022",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-033",
+      "to": "ALG-DEF-020",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-033",
+      "to": "ALG-THM-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-033",
+      "to": "ALG-THM-023",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-033",
+      "to": "ALG-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-033",
+      "to": "ALG-THM-022",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-033",
+      "to": "ALG-THM-023",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-033",
+      "to": "ALG-EX-009",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-033",
+      "to": "ALG-THM-027",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-034",
+      "to": "ALG-DEF-021",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-034",
+      "to": "ALG-DEF-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-034",
+      "to": "ALG-THM-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-034",
+      "to": "ALG-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-034",
+      "to": "ALG-THM-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-034",
+      "to": "ALG-THM-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-034",
+      "to": "ALG-THM-024",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-034",
+      "to": "ALG-THM-026",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-034",
+      "to": "ALG-EX-010",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-034",
+      "to": "ALG-PROB-010",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-009",
+      "to": "ALG-DEF-018",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-009",
+      "to": "ALG-DEF-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-009",
+      "to": "ALG-THM-020",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-009",
+      "to": "ALG-DEF-018",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-009",
+      "to": "ALG-THM-020",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-009",
+      "to": "ALG-THM-022",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-009",
+      "to": "ALG-EX-032",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-010",
+      "to": "ALG-DEF-021",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-010",
+      "to": "ALG-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-010",
+      "to": "ALG-THM-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-010",
+      "to": "ALG-THM-025",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-010",
+      "to": "ALG-THM-026",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-010",
+      "to": "ALG-EX-034",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-010",
+      "to": "ALG-PROB-023",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-011",
+      "to": "ALG-THM-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-011",
+      "to": "ALG-THM-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-011",
+      "to": "ALG-THM-026",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-011",
+      "to": "ALG-THM-027",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-011",
+      "to": "ALG-EX-011",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-012",
+      "to": "ALG-THM-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-012",
+      "to": "ALG-THM-023",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-012",
+      "to": "ALG-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-012",
+      "to": "ALG-THM-023",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-012",
+      "to": "ALG-THM-025",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-012",
+      "to": "ALG-EX-033",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-012",
+      "to": "ALG-PROB-023",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-023",
+      "to": "ALG-THM-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-023",
+      "to": "ALG-THM-023",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-023",
+      "to": "ALG-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-023",
+      "to": "ALG-THM-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-023",
+      "to": "ALG-THM-022",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-023",
+      "to": "ALG-THM-023",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-023",
+      "to": "ALG-THM-024",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-023",
+      "to": "ALG-THM-025",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-023",
+      "to": "ALG-THM-026",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-023",
+      "to": "ALG-PROB-012",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-023",
+      "to": "ALG-EX-034",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-027",
+      "to": "ALG-THM-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-027",
+      "to": "ALG-THM-023",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-027",
+      "to": "ALG-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-027",
+      "to": "ALG-THM-022",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-027",
+      "to": "ALG-THM-023",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-027",
+      "to": "ALG-THM-025",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-027",
+      "to": "ALG-THM-021",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-027",
+      "to": "ALG-DEF-034",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-019",
+      "to": "ALG-DEF-016",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-019",
+      "to": "ALG-DEF-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-019",
+      "to": "ALG-THM-023",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-019",
+      "to": "ALG-THM-023",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-019",
+      "to": "ALG-DEF-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-020",
+      "to": "ALG-DEF-018",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-020",
+      "to": "ALG-THM-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-020",
+      "to": "ALG-THM-021",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-021",
+      "to": "ALG-DEF-018",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-021",
+      "to": "ALG-DEF-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-021",
+      "to": "ALG-THM-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-021",
+      "to": "ALG-THM-022",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-022",
+      "to": "ALG-THM-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-022",
+      "to": "ALG-THM-021",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-022",
+      "to": "ALG-DEF-020",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-022",
+      "to": "ALG-THM-023",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-023",
+      "to": "ALG-THM-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-023",
+      "to": "ALG-DEF-020",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-023",
+      "to": "ALG-THM-025",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-024",
+      "to": "ALG-THM-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-024",
+      "to": "ALG-DEF-020",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-024",
+      "to": "ALG-THM-025",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-024",
+      "to": "ALG-THM-025",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-025",
+      "to": "ALG-THM-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-025",
+      "to": "ALG-DEF-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-025",
+      "to": "ALG-THM-019",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-025",
+      "to": "ALG-THM-026",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-025",
+      "to": "ALG-DEF-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-026",
+      "to": "ALG-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-026",
+      "to": "ALG-DEF-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-026",
+      "to": "ALG-THM-027",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-026",
+      "to": "ALG-DEF-021",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-027",
+      "to": "ALG-DEF-020",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-027",
+      "to": "ALG-DEF-021",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-027",
+      "to": "ALG-THM-022",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-027",
+      "to": "ALG-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-027",
+      "to": "ALG-THM-026",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-023",
+      "to": "ALG-DEF-024",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-023",
+      "to": "ALG-DEF-025",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-023",
+      "to": "ALG-DEF-030",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-023",
+      "to": "ALG-DEF-031",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-024",
+      "to": "ALG-DEF-023",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-024",
+      "to": "ALG-DEF-025",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-024",
+      "to": "ALG-DEF-029",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-024",
+      "to": "ALG-THM-034",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-025",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-025",
+      "to": "ALG-DEF-018",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-025",
+      "to": "ALG-DEF-019",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-025",
+      "to": "ALG-DEF-026",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-026",
+      "to": "ALG-DEF-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-026",
+      "to": "ALG-DEF-018",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-026",
+      "to": "ALG-DEF-027",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-026",
+      "to": "ALG-THM-028",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-026",
+      "to": "ALG-THM-029",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-026",
+      "to": "ALG-THM-034",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-027",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-027",
+      "to": "ALG-DEF-028",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-027",
+      "to": "ALG-THM-032",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-027",
+      "to": "ALG-THM-033",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-028",
+      "to": "ALG-DEF-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-028",
+      "to": "ALG-THM-032",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-028",
+      "to": "ALG-DEF-030",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-028",
+      "to": "ALG-DEF-033",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-029",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-029",
+      "to": "ALG-THM-030",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-029",
+      "to": "ALG-THM-031",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-029",
+      "to": "ALG-THM-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-029",
+      "to": "ALG-DEF-031",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-030",
+      "to": "ALG-DEF-023",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-030",
+      "to": "ALG-THM-033",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-030",
+      "to": "ALG-DEF-032",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-030",
+      "to": "ALG-THM-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-031",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-031",
+      "to": "ALG-DEF-030",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-031",
+      "to": "ALG-THM-033",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-031",
+      "to": "ALG-THM-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-031",
+      "to": "ALG-THM-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-012",
+      "to": "ALG-DEF-023",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-012",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-012",
+      "to": "ALG-DEF-023",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-012",
+      "to": "ALG-DEF-024",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-012",
+      "to": "ALG-EX-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-012",
+      "to": "ALG-PROB-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-013",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-013",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-013",
+      "to": "ALG-DEF-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-013",
+      "to": "ALG-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-013",
+      "to": "ALG-DEF-026",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-013",
+      "to": "ALG-DEF-027",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-013",
+      "to": "ALG-EX-012",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-013",
+      "to": "ALG-EX-014",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-013",
+      "to": "ALG-EX-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-014",
+      "to": "ALG-DEF-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-014",
+      "to": "ALG-DEF-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-014",
+      "to": "ALG-THM-032",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-014",
+      "to": "ALG-DEF-028",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-014",
+      "to": "ALG-THM-032",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-014",
+      "to": "ALG-EX-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-014",
+      "to": "ALG-EX-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-DEF-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-THM-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-THM-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-THM-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-THM-028",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-THM-029",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-THM-034",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-EX-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-EX-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-035",
+      "to": "ALG-PROB-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-036",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-036",
+      "to": "ALG-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-036",
+      "to": "ALG-THM-030",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-036",
+      "to": "ALG-THM-031",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-036",
+      "to": "ALG-THM-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-036",
+      "to": "ALG-THM-030",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-036",
+      "to": "ALG-THM-031",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-036",
+      "to": "ALG-EX-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-036",
+      "to": "ALG-EX-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-036",
+      "to": "ALG-PROB-014",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-DEF-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-DEF-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-DEF-030",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-THM-032",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-THM-033",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-THM-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-THM-032",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-THM-033",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-THM-035",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-EX-014",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-EX-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-037",
+      "to": "ALG-PROB-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-013",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-013",
+      "to": "ALG-DEF-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-013",
+      "to": "ALG-THM-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-013",
+      "to": "ALG-DEF-024",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-013",
+      "to": "ALG-DEF-025",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-013",
+      "to": "ALG-THM-034",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-013",
+      "to": "ALG-EX-012",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-013",
+      "to": "ALG-EX-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-013",
+      "to": "ALG-PROB-024",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-014",
+      "to": "ALG-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-014",
+      "to": "ALG-THM-030",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-014",
+      "to": "ALG-THM-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-014",
+      "to": "ALG-THM-030",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-014",
+      "to": "ALG-THM-034",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-014",
+      "to": "ALG-EX-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-014",
+      "to": "ALG-PROB-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-014",
+      "to": "ALG-PROB-024",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-015",
+      "to": "ALG-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-015",
+      "to": "ALG-THM-030",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-015",
+      "to": "ALG-THM-031",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-015",
+      "to": "ALG-THM-030",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-015",
+      "to": "ALG-THM-031",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-015",
+      "to": "ALG-EX-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-015",
+      "to": "ALG-PROB-014",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-015",
+      "to": "ALG-PROB-024",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-016",
+      "to": "ALG-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-016",
+      "to": "ALG-DEF-030",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-016",
+      "to": "ALG-DEF-031",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-016",
+      "to": "ALG-THM-033",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-016",
+      "to": "ALG-DEF-030",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-016",
+      "to": "ALG-DEF-031",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-016",
+      "to": "ALG-THM-033",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-016",
+      "to": "ALG-EX-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-016",
+      "to": "ALG-PROB-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-016",
+      "to": "ALG-PROB-024",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-024",
+      "to": "ALG-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-024",
+      "to": "ALG-THM-030",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-024",
+      "to": "ALG-THM-031",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-024",
+      "to": "ALG-THM-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-024",
+      "to": "ALG-THM-030",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-024",
+      "to": "ALG-THM-031",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-024",
+      "to": "ALG-EX-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-024",
+      "to": "ALG-PROB-014",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-024",
+      "to": "ALG-PROB-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-028",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-028",
+      "to": "ALG-THM-021",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-028",
+      "to": "ALG-THM-029",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-028",
+      "to": "ALG-THM-034",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-028",
+      "to": "ALG-THM-029",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-028",
+      "to": "ALG-THM-034",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-028",
+      "to": "ALG-DEF-019",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-029",
+      "to": "ALG-THM-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-029",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-029",
+      "to": "ALG-THM-030",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-029",
+      "to": "ALG-THM-035",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-029",
+      "to": "ALG-THM-030",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-029",
+      "to": "ALG-THM-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-029",
+      "to": "ALG-DEF-018",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-030",
+      "to": "ALG-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-030",
+      "to": "ALG-THM-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-030",
+      "to": "ALG-THM-031",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-030",
+      "to": "ALG-THM-035",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-030",
+      "to": "ALG-THM-031",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-030",
+      "to": "ALG-THM-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-030",
+      "to": "ALG-PROB-014",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-031",
+      "to": "ALG-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-031",
+      "to": "ALG-THM-030",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-031",
+      "to": "ALG-THM-035",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-031",
+      "to": "ALG-THM-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-031",
+      "to": "ALG-DEF-030",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-031",
+      "to": "ALG-PROB-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-032",
+      "to": "ALG-DEF-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-032",
+      "to": "ALG-DEF-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-032",
+      "to": "ALG-THM-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-032",
+      "to": "ALG-DEF-033",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-032",
+      "to": "ALG-DEF-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-032",
+      "to": "ALG-THM-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-032",
+      "to": "ALG-EX-014",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-032",
+      "to": "ALG-EX-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-033",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-033",
+      "to": "ALG-DEF-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-033",
+      "to": "ALG-DEF-030",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-033",
+      "to": "ALG-THM-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-033",
+      "to": "ALG-DEF-031",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-033",
+      "to": "ALG-THM-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-033",
+      "to": "ALG-EX-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-033",
+      "to": "ALG-PROB-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-034",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-034",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-034",
+      "to": "ALG-THM-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-034",
+      "to": "ALG-THM-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-034",
+      "to": "ALG-THM-030",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-034",
+      "to": "ALG-THM-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-034",
+      "to": "ALG-EX-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-034",
+      "to": "ALG-PROB-013",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-034",
+      "to": "ALG-PROB-014",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-035",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-035",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-035",
+      "to": "ALG-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-035",
+      "to": "ALG-THM-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-035",
+      "to": "ALG-THM-031",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-035",
+      "to": "ALG-THM-030",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-035",
+      "to": "ALG-THM-034",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-035",
+      "to": "ALG-DEF-031",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-035",
+      "to": "ALG-EX-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-035",
+      "to": "ALG-PROB-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-032",
+      "to": "ALG-DEF-023",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-032",
+      "to": "ALG-DEF-033",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-032",
+      "to": "ALG-DEF-034",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-032",
+      "to": "ALG-THM-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-033",
+      "to": "ALG-DEF-032",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-033",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-033",
+      "to": "ALG-DEF-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-033",
+      "to": "ALG-DEF-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-033",
+      "to": "ALG-THM-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-033",
+      "to": "ALG-DEF-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-033",
+      "to": "ALG-EX-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-034",
+      "to": "ALG-DEF-032",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-034",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-034",
+      "to": "ALG-DEF-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-034",
+      "to": "ALG-THM-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-034",
+      "to": "ALG-DEF-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-034",
+      "to": "ALG-EX-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-035",
+      "to": "ALG-DEF-032",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-035",
+      "to": "ALG-DEF-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-035",
+      "to": "ALG-THM-039",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-DEF-035",
+      "to": "ALG-DEF-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-035",
+      "to": "ALG-DEF-038",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-035",
+      "to": "ALG-THM-040",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-035",
+      "to": "ALG-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-036",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-036",
+      "to": "ALG-DEF-010",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-036",
+      "to": "ALG-THM-041",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-DEF-036",
+      "to": "ALG-DEF-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-036",
+      "to": "ALG-DEF-039",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-036",
+      "to": "ALG-THM-041",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-036",
+      "to": "ALG-THM-042",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-037",
+      "to": "ALG-DEF-033",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-037",
+      "to": "ALG-DEF-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-037",
+      "to": "ALG-THM-038",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-DEF-037",
+      "to": "ALG-DEF-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-037",
+      "to": "ALG-DEF-038",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-037",
+      "to": "ALG-THM-038",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-038",
+      "to": "ALG-DEF-037",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-038",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-038",
+      "to": "ALG-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-038",
+      "to": "ALG-THM-040",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-DEF-038",
+      "to": "ALG-THM-044",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-DEF-038",
+      "to": "ALG-DEF-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-038",
+      "to": "ALG-THM-040",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-038",
+      "to": "ALG-THM-044",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-039",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-039",
+      "to": "ALG-DEF-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-039",
+      "to": "ALG-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-DEF-039",
+      "to": "ALG-THM-042",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-DEF-039",
+      "to": "ALG-THM-043",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-DEF-039",
+      "to": "ALG-DEF-038",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-039",
+      "to": "ALG-THM-042",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-DEF-039",
+      "to": "ALG-THM-043",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-015",
+      "to": "ALG-DEF-032",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-015",
+      "to": "ALG-DEF-033",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-015",
+      "to": "ALG-DEF-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-015",
+      "to": "ALG-THM-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-015",
+      "to": "ALG-THM-037",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-015",
+      "to": "ALG-DEF-033",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-015",
+      "to": "ALG-DEF-034",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-015",
+      "to": "ALG-THM-036",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-015",
+      "to": "ALG-THM-037",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-015",
+      "to": "ALG-EX-038",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-016",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-016",
+      "to": "ALG-DEF-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-016",
+      "to": "ALG-DEF-038",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-016",
+      "to": "ALG-THM-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-016",
+      "to": "ALG-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-016",
+      "to": "ALG-DEF-038",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-016",
+      "to": "ALG-THM-039",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-016",
+      "to": "ALG-THM-040",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-016",
+      "to": "ALG-PROB-018",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-016",
+      "to": "ALG-EX-039",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-017",
+      "to": "ALG-DEF-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-017",
+      "to": "ALG-DEF-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-017",
+      "to": "ALG-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-017",
+      "to": "ALG-THM-042",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-017",
+      "to": "ALG-THM-043",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-017",
+      "to": "ALG-THM-041",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-017",
+      "to": "ALG-THM-042",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-017",
+      "to": "ALG-THM-043",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-017",
+      "to": "ALG-EX-039",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-017",
+      "to": "ALG-EX-040",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-DEF-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-DEF-033",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-DEF-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-DEF-037",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-THM-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-THM-037",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-THM-038",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-THM-036",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-THM-037",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-THM-038",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-EX-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-038",
+      "to": "ALG-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-039",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-039",
+      "to": "ALG-DEF-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-039",
+      "to": "ALG-DEF-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-039",
+      "to": "ALG-THM-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-039",
+      "to": "ALG-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-039",
+      "to": "ALG-THM-042",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-039",
+      "to": "ALG-THM-039",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-039",
+      "to": "ALG-THM-041",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-039",
+      "to": "ALG-THM-042",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-039",
+      "to": "ALG-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-039",
+      "to": "ALG-PROB-019",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-040",
+      "to": "ALG-DEF-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-040",
+      "to": "ALG-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-040",
+      "to": "ALG-THM-042",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-040",
+      "to": "ALG-THM-043",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-040",
+      "to": "ALG-THM-044",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-040",
+      "to": "ALG-THM-042",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-040",
+      "to": "ALG-THM-043",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-040",
+      "to": "ALG-THM-044",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-040",
+      "to": "ALG-EX-039",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-040",
+      "to": "ALG-PROB-020",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-017",
+      "to": "ALG-DEF-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-017",
+      "to": "ALG-DEF-032",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-017",
+      "to": "ALG-DEF-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-017",
+      "to": "ALG-THM-031",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-017",
+      "to": "ALG-THM-037",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-017",
+      "to": "ALG-THM-037",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-017",
+      "to": "ALG-DEF-034",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-017",
+      "to": "ALG-THM-031",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-017",
+      "to": "ALG-EX-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-017",
+      "to": "ALG-PROB-018",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-018",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-018",
+      "to": "ALG-DEF-038",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-018",
+      "to": "ALG-THM-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-018",
+      "to": "ALG-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-018",
+      "to": "ALG-THM-040",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-018",
+      "to": "ALG-THM-039",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-018",
+      "to": "ALG-DEF-038",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-018",
+      "to": "ALG-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-018",
+      "to": "ALG-EX-039",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-019",
+      "to": "ALG-DEF-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-019",
+      "to": "ALG-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-019",
+      "to": "ALG-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-019",
+      "to": "ALG-THM-042",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-019",
+      "to": "ALG-THM-042",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-019",
+      "to": "ALG-THM-041",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-019",
+      "to": "ALG-THM-040",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-019",
+      "to": "ALG-EX-039",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-019",
+      "to": "ALG-PROB-018",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-020",
+      "to": "ALG-DEF-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-020",
+      "to": "ALG-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-020",
+      "to": "ALG-THM-042",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-020",
+      "to": "ALG-THM-043",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-020",
+      "to": "ALG-THM-044",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-020",
+      "to": "ALG-THM-043",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-020",
+      "to": "ALG-THM-044",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-020",
+      "to": "ALG-THM-042",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-020",
+      "to": "ALG-EX-040",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-020",
+      "to": "ALG-PROB-019",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-025",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-025",
+      "to": "ALG-DEF-038",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-025",
+      "to": "ALG-THM-037",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-025",
+      "to": "ALG-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-025",
+      "to": "ALG-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-025",
+      "to": "ALG-THM-040",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-025",
+      "to": "ALG-THM-041",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-025",
+      "to": "ALG-THM-037",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-025",
+      "to": "ALG-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-025",
+      "to": "ALG-EX-017",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-025",
+      "to": "ALG-EX-039",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-028",
+      "to": "ALG-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-028",
+      "to": "ALG-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-028",
+      "to": "ALG-THM-042",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-PROB-028",
+      "to": "ALG-THM-040",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-028",
+      "to": "ALG-THM-041",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-028",
+      "to": "ALG-THM-042",
+      "kind": "tests"
+    },
+    {
+      "from": "ALG-PROB-028",
+      "to": "ALG-THM-039",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-PROB-028",
+      "to": "ALG-THM-043",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-036",
+      "to": "ALG-DEF-032",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-036",
+      "to": "ALG-DEF-033",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-036",
+      "to": "ALG-DEF-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-036",
+      "to": "ALG-DEF-030",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-036",
+      "to": "ALG-THM-038",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-036",
+      "to": "ALG-DEF-028",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-036",
+      "to": "ALG-THM-032",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-036",
+      "to": "ALG-DEF-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-036",
+      "to": "ALG-EX-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-037",
+      "to": "ALG-DEF-034",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-037",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-037",
+      "to": "ALG-THM-029",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-037",
+      "to": "ALG-THM-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-037",
+      "to": "ALG-DEF-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-037",
+      "to": "ALG-THM-025",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-037",
+      "to": "ALG-EX-015",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-038",
+      "to": "ALG-DEF-037",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-038",
+      "to": "ALG-DEF-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-038",
+      "to": "ALG-THM-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-038",
+      "to": "ALG-THM-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-038",
+      "to": "ALG-THM-040",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-038",
+      "to": "ALG-THM-042",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-038",
+      "to": "ALG-PROB-028",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-039",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-039",
+      "to": "ALG-DEF-018",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-039",
+      "to": "ALG-THM-040",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-039",
+      "to": "ALG-THM-040",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-039",
+      "to": "ALG-THM-031",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-039",
+      "to": "ALG-DEF-038",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-039",
+      "to": "ALG-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-040",
+      "to": "ALG-DEF-038",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-040",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-040",
+      "to": "ALG-DEF-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-040",
+      "to": "ALG-THM-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-040",
+      "to": "ALG-THM-044",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-040",
+      "to": "ALG-THM-038",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-040",
+      "to": "ALG-THM-042",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-040",
+      "to": "ALG-THM-043",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-040",
+      "to": "ALG-THM-044",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-041",
+      "to": "ALG-DEF-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-041",
+      "to": "ALG-DEF-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-041",
+      "to": "ALG-THM-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-041",
+      "to": "ALG-THM-042",
+      "kind": "corollaries"
+    },
+    {
+      "from": "ALG-THM-041",
+      "to": "ALG-THM-042",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-041",
+      "to": "ALG-DEF-039",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-041",
+      "to": "ALG-EX-017",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-041",
+      "to": "ALG-EX-018",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-042",
+      "to": "ALG-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-042",
+      "to": "ALG-DEF-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-042",
+      "to": "ALG-THM-001",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-042",
+      "to": "ALG-THM-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-042",
+      "to": "ALG-THM-040",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-042",
+      "to": "ALG-THM-043",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-042",
+      "to": "ALG-DEF-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-042",
+      "to": "ALG-PROB-028",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-043",
+      "to": "ALG-DEF-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-043",
+      "to": "ALG-THM-042",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-043",
+      "to": "ALG-THM-003",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-043",
+      "to": "ALG-THM-040",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-043",
+      "to": "ALG-THM-041",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-043",
+      "to": "ALG-THM-044",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-043",
+      "to": "ALG-EX-017",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-044",
+      "to": "ALG-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-044",
+      "to": "ALG-THM-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-044",
+      "to": "ALG-THM-007",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-044",
+      "to": "ALG-THM-024",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-THM-044",
+      "to": "ALG-DEF-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-044",
+      "to": "ALG-DEF-036",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-044",
+      "to": "CROSS-007",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-THM-044",
+      "to": "CROSS-002",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-018",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-018",
+      "to": "ALG-DEF-038",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-018",
+      "to": "ALG-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-018",
+      "to": "ALG-THM-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-018",
+      "to": "ALG-THM-040",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-018",
+      "to": "ALG-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-018",
+      "to": "ANL-DEF-037",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-019",
+      "to": "ALG-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-019",
+      "to": "ALG-THM-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-019",
+      "to": "ALG-DEF-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-019",
+      "to": "ALG-THM-041",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-019",
+      "to": "ALG-EX-017",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-019",
+      "to": "ALG-PROB-019",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-020",
+      "to": "ALG-DEF-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-020",
+      "to": "ALG-THM-013",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-020",
+      "to": "ALG-THM-005",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-020",
+      "to": "ALG-THM-013",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-020",
+      "to": "ALG-EX-005",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-020",
+      "to": "ALG-THM-004",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-021",
+      "to": "ALG-THM-014",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-021",
+      "to": "ALG-THM-006",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-021",
+      "to": "ALG-DEF-012",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-021",
+      "to": "ALG-THM-005",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-021",
+      "to": "ALG-THM-014",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-021",
+      "to": "ALG-EX-002",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-021",
+      "to": "ALG-THM-009",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-022",
+      "to": "ALG-DEF-016",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-022",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-022",
+      "to": "ALG-THM-028",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-022",
+      "to": "ALG-DEF-026",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-022",
+      "to": "ALG-THM-029",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-022",
+      "to": "ALG-THM-033",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-023",
+      "to": "ALG-THM-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-023",
+      "to": "ALG-DEF-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-023",
+      "to": "ALG-THM-017",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-023",
+      "to": "ALG-THM-015",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-024",
+      "to": "ALG-DEF-036",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-024",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-024",
+      "to": "ALG-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-024",
+      "to": "ALG-DEF-036",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-024",
+      "to": "ALG-THM-044",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-024",
+      "to": "ALG-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-025",
+      "to": "ALG-DEF-035",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-025",
+      "to": "ALG-DEF-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-025",
+      "to": "ALG-THM-039",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-025",
+      "to": "ALG-THM-040",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-025",
+      "to": "ALG-DEF-035",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-025",
+      "to": "ALG-THM-043",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-025",
+      "to": "ALG-EX-016",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-026",
+      "to": "ALG-THM-027",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-026",
+      "to": "ALG-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-026",
+      "to": "ALG-DEF-021",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-026",
+      "to": "ALG-THM-025",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-026",
+      "to": "ALG-THM-026",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-026",
+      "to": "ALG-EX-010",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-027",
+      "to": "ALG-DEF-016",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-027",
+      "to": "ALG-THM-015",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-027",
+      "to": "ALG-DEF-023",
+      "kind": "depends"
+    },
+    {
+      "from": "ALG-EX-027",
+      "to": "ALG-THM-015",
+      "kind": "illustrates"
+    },
+    {
+      "from": "ALG-EX-027",
+      "to": "ALG-THM-035",
+      "kind": "related"
+    },
+    {
+      "from": "ALG-EX-027",
+      "to": "ALG-EX-023",
+      "kind": "related"
+    },
+    {
       "from": "CROSS-001",
       "to": "ANL-THM-006",
       "kind": "depends"
@@ -4977,7 +13621,277 @@
     },
     {
       "from": "CROSS-001",
+      "to": "ALG-THM-043",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-001",
+      "to": "ALG-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-001",
+      "to": "CROSS-002",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-001",
+      "to": "CROSS-010",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-001",
+      "to": "ALG-EX-018",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-002",
       "to": "ANL-THM-007",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-002",
+      "to": "ANL-THM-006",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-002",
+      "to": "ALG-THM-043",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-002",
+      "to": "ALG-THM-041",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-002",
+      "to": "CROSS-001",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-002",
+      "to": "CROSS-008",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-002",
+      "to": "ALG-EX-018",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-003",
+      "to": "ANL-PROB-017",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-003",
+      "to": "ALG-THM-044",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-003",
+      "to": "ALG-DEF-023",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-003",
+      "to": "CROSS-005",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-003",
+      "to": "ALG-EX-024",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-004",
+      "to": "ALG-THM-013",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-004",
+      "to": "ALG-THM-015",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-004",
+      "to": "ANL-DEF-014",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-004",
+      "to": "ANL-THM-017",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-004",
+      "to": "CROSS-006",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-004",
+      "to": "ANL-EX-028",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-005",
+      "to": "ANL-DEF-036",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-005",
+      "to": "ANL-THM-045",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-005",
+      "to": "ALG-THM-044",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-005",
+      "to": "ANL-EX-027",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-005",
+      "to": "CROSS-009",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-006",
+      "to": "ALG-THM-043",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-006",
+      "to": "ANL-THM-046",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-006",
+      "to": "ANL-DEF-037",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-006",
+      "to": "ALG-EX-019",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-006",
+      "to": "CROSS-004",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-007",
+      "to": "ALG-THM-044",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-007",
+      "to": "ANL-THM-025",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-007",
+      "to": "ANL-DEF-018",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-007",
+      "to": "ALG-EX-024",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-007",
+      "to": "ANL-PROB-014",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-008",
+      "to": "ANL-DEF-004",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-008",
+      "to": "ANL-THM-005",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-008",
+      "to": "ALG-DEF-026",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-008",
+      "to": "CROSS-002",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-008",
+      "to": "ALG-THM-038",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-009",
+      "to": "ALG-THM-028",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-009",
+      "to": "ALG-THM-020",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-009",
+      "to": "ANL-DEF-024",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-009",
+      "to": "ANL-THM-015",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-009",
+      "to": "ANL-EX-024",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-009",
+      "to": "CROSS-005",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-010",
+      "to": "ANL-DEF-037",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-010",
+      "to": "ANL-THM-046",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-010",
+      "to": "ALG-EX-018",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-010",
+      "to": "ALG-THM-019",
+      "kind": "depends"
+    },
+    {
+      "from": "CROSS-010",
+      "to": "ANL-EX-020",
+      "kind": "related"
+    },
+    {
+      "from": "CROSS-010",
+      "to": "CROSS-001",
       "kind": "related"
     }
   ],
