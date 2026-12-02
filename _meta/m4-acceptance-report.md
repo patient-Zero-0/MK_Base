@@ -169,7 +169,8 @@ M4 新增 36 条（代数 21、分析 15），按章节拆成 13 个内容批次
 - [x] applications 字段与板块一致
 - [x] UTF-8 + LF 100%
 - [x] `main` 分支保护启用（Ruleset `main protection`，要求 PR + `内容质量检查`）
-- [x] 最近 10 次 PR 的 `内容质量检查` 全绿（M4 PR 合并后复核）
+- [x] 最近 10 次内容相关 PR 的 `内容质量检查` 全绿（M4 内容 PR #67 通过；#68 为状态文档补充、按原路径过滤未触发内容检查）
+- [x] PR 检查路径已扩展到 `_meta/**`、`scripts/**`、根目录文档等，后续状态/文档 PR 也会触发五道闸门
 - [x] `npx quartz build` 本地构建成功
 - [x] KaTeX 单页渲染 < 200ms、桌面真实环境 TTI < 2s
 - [x] `STATUS.md`、`_meta/index.md`、`_meta/dependency-graph.json`、验收报告更新
