@@ -189,6 +189,7 @@ def main() -> int:
     output_path.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
+        newline="\n",
     )
     print(f"\n✅ 已写入 {output_path}")
     return 1 if dangling else 0

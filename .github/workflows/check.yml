@@ -62,7 +62,7 @@ jobs:
         # 任何 parse error 均视为失败
 
       # ── 检查 4：Markdown 格式规范 ────────────────────────────────────────
-      - name: "[4/4] Markdown 格式规范"
+      - name: "[4/5] Markdown 格式规范"
         run: |
           npx markdownlint \
             'analysis/**/*.md' \
@@ -70,3 +70,8 @@ jobs:
             '_cross/**/*.md' \
             --ignore 'node_modules' \
             --config .markdownlint.json
+
+      # ── 检查 5：M4 验收指标 ─────────────────────────────────────────────
+      - name: "[5/5] M4 验收指标（stable 数 / 覆盖率 / 板块完整性）"
+        run: |
+          python3 scripts/check_acceptance.py
